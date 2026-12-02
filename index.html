@@ -1,834 +1,257 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Supermercado Itambé — Taubaté/SP</title>
-<meta name="description" content="Compre online no Supermercado Itambé em Taubaté/SP. Ofertas, entrega rápida e os melhores produtos para sua casa." />
-<meta name="theme-color" content="#191982" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23d81634'/%3E%3Ctext x='50' y='68' font-family='Arial' font-size='56' font-weight='bold' fill='%23FFDE21' text-anchor='middle'%3EI%3C/text%3E%3C/svg%3E" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
+<meta name="description" content="Compre online no Supermercado Itambé em Taubaté/SP. Ofertas, entrega rápida e os melhores produtos para sua casa.">
+<meta name="theme-color" content="#191982">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23d81634'/%3E%3Ctext x='50' y='68' font-family='Arial' font-size='56' font-weight='bold' fill='%23FFDE21' text-anchor='middle'%3EI%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* ================= RESET / BASE ================= */
-:root{
-  --brand-blue:#191982;
-  --brand-blue-2:#2525C3;
-  --brand-yellow:#FFDE21;
-  --brand-red:#d81634;
-  --brand-red-2:#d80929;
-  --text:#1A202C;
-  --text-2:#2D3748;
-  --text-3:#4A5568;
-  --text-4:#718096;
-  --border:#E2E8F0;
-  --bg:#f5f5f5;
-  --bg-2:#F7FAFC;
-  --bg-3:#EDF2F7;
-  --radius:8px;
-  --container:1440px;
-}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:130px}
-html,body{margin:0;padding:0}
-body{
-  font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
-  background:var(--bg);color:var(--text);line-height:1.4;-webkit-font-smoothing:antialiased;
-}
-a{text-decoration:none;color:inherit}
-button{font-family:inherit;font-size:inherit;color:inherit;cursor:pointer;border:none;background:none}
-img{max-width:100%;display:block}
-h1,h2,h3,h4,h5,h6,p{margin:0}
-input,textarea,button{font-family:inherit;font-size:inherit;color:inherit}
-.icon{width:20px;height:20px;display:block;flex-shrink:0}
-.icon-sm{width:14px;height:14px}
-
-/* ================= TOPBAR ================= */
-.topbar{background:var(--brand-blue);color:#fff;border-bottom:1px solid var(--brand-blue-2)}
-.topbar-inner{
-  display:flex;align-items:center;justify-content:space-between;gap:24px;
-  max-width:var(--container);margin:0 auto;padding:12px 16px;font-size:12px;
-}
-.store-info{display:flex;align-items:center;gap:6px;min-width:0}
-.store-info b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.topbar-links{display:flex;align-items:center;gap:16px;flex-shrink:0}
-.topbar-links a,.topbar-links span{display:flex;align-items:center;gap:8px;white-space:nowrap}
-.topbar-links a:hover{text-decoration:underline}
-.topbar-links .icon{width:14px;height:14px}
-@media(max-width:992px){.topbar .prefix{display:none}}
-@media(max-width:768px){.topbar-phone{display:none}.topbar-links a span{display:none}}
-
-/* ================= HEADER ================= */
-.header-sticky{position:sticky;top:0;z-index:50}
-.header-main{background:var(--brand-yellow);color:var(--brand-red)}
-.header-main-inner{
-  display:flex;align-items:center;gap:16px;
-  max-width:var(--container);margin:0 auto;padding:8px 16px;
-}
-.logo{display:flex;align-items:center;gap:10px;flex-shrink:0;color:var(--brand-red)}
-.logo-mark{
-  width:48px;height:48px;border-radius:50%;
-  background:var(--brand-red);color:var(--brand-yellow);
-  display:flex;align-items:center;justify-content:center;
-  font-weight:700;font-size:22px;box-shadow:0 4px 12px rgba(216,22,52,.35);
-}
-.logo-text{display:flex;flex-direction:column;line-height:1}
-.logo-text small{font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;opacity:.75}
-.logo-text strong{font-size:20px;font-weight:700;letter-spacing:1px;margin-top:2px}
-
-.search{flex:1;display:flex;position:relative;max-width:640px}
-.search input{
-  width:100%;height:48px;border-radius:12px;border:1px solid var(--border);
-  background:#fff;padding:6px 56px 6px 20px;font-size:14px;color:var(--text);outline:none;
-}
-.search input:focus{border-color:#c9d1dc;box-shadow:0 0 0 3px rgba(25,25,130,.08)}
-.search button{
-  position:absolute;right:0;top:0;height:100%;width:52px;
-  display:flex;align-items:center;justify-content:center;
-  border-radius:0 12px 12px 0;color:var(--text-3);
-}
-.search button:hover{background:var(--bg-2)}
-
-.header-actions{display:flex;align-items:center;gap:4px;margin-left:auto}
-.icon-btn{
-  display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;
-  font-size:14px;font-weight:500;color:var(--brand-red);position:relative;white-space:nowrap;
-}
-.icon-btn:hover{background:rgba(216,22,52,.08)}
-.cart-count{
-  position:absolute;top:2px;right:2px;background:var(--brand-red);color:#fff;
-  font-size:10px;font-weight:700;min-width:18px;height:18px;border-radius:9px;
-  display:flex;align-items:center;justify-content:center;padding:0 4px;
-  transform:translate(30%,-10%);
-}
-.cart-count.bump{animation:bump .3s ease}
-@keyframes bump{0%{transform:translate(30%,-10%) scale(1)}50%{transform:translate(30%,-10%) scale(1.35)}100%{transform:translate(30%,-10%) scale(1)}}
-
-/* ================= NAV ================= */
-.header-nav{background:var(--brand-yellow);border-top:1px solid rgba(216,22,52,.12)}
-.header-nav-inner{
-  display:flex;align-items:center;gap:4px;
-  max-width:var(--container);margin:0 auto;padding:0 16px;flex-wrap:wrap;
-}
-.nav-item{position:relative}
-.nav-categories{
-  display:flex;align-items:center;gap:8px;
-  padding:10px 18px;border-radius:8px;margin:8px 0;
-  background:var(--brand-red);color:#fff;font-weight:600;font-size:14px;
-}
-.nav-categories:hover{background:#b7112a}
-.nav-link{
-  padding:10px 14px;border-radius:8px;
-  font-weight:500;font-size:14px;color:var(--brand-red);white-space:nowrap;
-}
-.nav-link:hover{background:rgba(216,22,52,.08)}
-
-/* ================= DROPDOWNS ================= */
-.dropdown-menu{
-  position:absolute;top:calc(100% + 6px);right:0;min-width:200px;
-  background:#fff;color:var(--text);border-radius:12px;
-  box-shadow:0 16px 40px rgba(15,23,42,.18);padding:8px;display:none;z-index:100;
-}
-.dropdown-menu.open{display:block}
-.dropdown-menu a{display:block;padding:10px 12px;border-radius:8px;font-size:14px}
-.dropdown-menu a:hover{background:var(--bg-2)}
-
-.mega-menu{
-  position:absolute;top:calc(100% + 6px);left:0;width:min(760px,90vw);
-  background:#fff;color:var(--text);border-radius:14px;
-  box-shadow:0 20px 44px rgba(15,23,42,.18);padding:14px;display:none;z-index:100;
-  max-height:70vh;overflow-y:auto;
-}
-.mega-menu.open{display:block}
-.mega-menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
-.mega-menu a{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:8px;font-size:14px}
-.mega-menu a:hover{background:var(--bg-2)}
-.mega-menu a span{font-size:18px;width:24px;text-align:center}
-
-/* ================= HERO ================= */
-.hero{position:relative;overflow:hidden;background:#0f0f4d}
-.hero-track{display:flex;transition:transform .6s cubic-bezier(.4,0,.2,1)}
-.hero-slide{
-  min-width:100%;min-height:340px;display:flex;align-items:center;
-  padding:56px 48px;color:#fff;position:relative;overflow:hidden;
-}
-.hero-slide::before{
-  content:'';position:absolute;right:-80px;top:-80px;
-  width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.08);
-}
-.hero-slide::after{
-  content:'';position:absolute;right:80px;bottom:-120px;
-  width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.06);
-}
-.hero-slide--blue{background:linear-gradient(120deg,#191982 0%,#3a3ac9 100%)}
-.hero-slide--red{background:linear-gradient(120deg,#a10f26 0%,#d81634 100%)}
-.hero-slide--yellow{background:linear-gradient(120deg,#c9a800 0%,#ffde21 100%);color:#3a2d00}
-.hero-content{max-width:560px;position:relative;z-index:2;display:flex;flex-direction:column;gap:10px}
-.hero-tag{
-  display:inline-flex;align-self:flex-start;
-  background:rgba(255,255,255,.18);backdrop-filter:blur(4px);
-  padding:4px 12px;border-radius:99px;font-size:12px;font-weight:600;
-  letter-spacing:.5px;text-transform:uppercase;
-}
-.hero-content h1,.hero-content h2{font-size:34px;line-height:1.15;font-weight:700}
-.hero-content p{font-size:15px;opacity:.9}
-.hero-btn{
-  align-self:flex-start;margin-top:8px;background:#fff;color:var(--brand-red);
-  padding:12px 22px;border-radius:10px;font-weight:600;font-size:14px;
-  transition:transform .2s, box-shadow .2s;
-}
-.hero-btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.2)}
-.hero-slide--yellow .hero-btn{background:var(--brand-red);color:#fff}
-.hero-arrow{
-  position:absolute;top:50%;transform:translateY(-50%);
-  width:44px;height:44px;border-radius:50%;
-  background:rgba(255,255,255,.22);color:#fff;
-  display:flex;align-items:center;justify-content:center;z-index:3;
-  backdrop-filter:blur(4px);transition:background .2s;
-}
-.hero-arrow:hover{background:rgba(255,255,255,.4)}
-.hero-arrow.prev{left:16px}
-.hero-arrow.next{right:16px}
-.hero-dots{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:3}
-.hero-dot{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.5);transition:all .2s;padding:0}
-.hero-dot.active{background:#fff;width:28px;border-radius:5px}
-@media(max-width:768px){
-  .hero-slide{min-height:280px;padding:32px 24px}
-  .hero-content h1,.hero-content h2{font-size:24px}
-  .hero-content p{font-size:13px}
-  .hero-arrow{display:none}
-}
-
-/* ================= SECTIONS ================= */
-.section{padding:24px 0}
-.section-header{
-  display:flex;align-items:center;justify-content:space-between;gap:16px;
-  max-width:var(--container);margin:0 auto 16px;padding:0 24px;
-}
-.section-title{font-size:20px;font-weight:600;color:var(--text)}
-.section-link{font-size:13px;font-weight:500;color:var(--brand-red)}
-.section-link:hover{text-decoration:underline}
-
-/* ================= CAROUSEL ================= */
-.carousel{position:relative;max-width:var(--container);margin:0 auto}
-.carousel-track{
-  display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;
-  scroll-behavior:smooth;padding:4px 24px 16px;
-  scrollbar-width:none;-ms-overflow-style:none;
-}
-.carousel-track::-webkit-scrollbar{display:none}
-.carousel-track > *{scroll-snap-align:start;flex-shrink:0}
-.carousel-arrow{
-  position:absolute;top:50%;transform:translateY(-50%);
-  width:40px;height:40px;border-radius:50%;background:#fff;color:var(--text-2);
-  box-shadow:0 4px 14px rgba(15,23,42,.18);
-  display:flex;align-items:center;justify-content:center;z-index:4;
-  transition:transform .2s;
-}
-.carousel-arrow:hover{transform:translateY(-50%) scale(1.08)}
-.carousel-arrow.prev{left:6px}
-.carousel-arrow.next{right:6px}
-@media(max-width:992px){.carousel-arrow{display:none}}
-
-/* ================= DEPARTAMENTOS ================= */
-.dept-card{
-  display:flex;align-items:center;gap:12px;
-  background:var(--bg-3);border:1px solid transparent;border-radius:40px;
-  padding:8px 20px 8px 8px;transition:all .2s;white-space:nowrap;
-}
-.dept-card:hover{transform:translateY(-3px);border-color:var(--border);background:#e8edf3}
-.dept-icon{
-  width:44px;height:44px;border-radius:50%;background:#fff;
-  display:flex;align-items:center;justify-content:center;font-size:22px;
-  box-shadow:0 2px 6px rgba(15,23,42,.08);
-}
-.dept-name{font-size:13px;font-weight:500;color:var(--text-3);max-width:180px;overflow:hidden;text-overflow:ellipsis}
-
-/* ================= PRODUTOS ================= */
-.product-card{
-  width:220px;background:#fff;border-radius:12px;padding:12px;
-  display:flex;flex-direction:column;gap:8px;
-  box-shadow:0 0 2px rgba(0,0,0,.15);transition:transform .2s, box-shadow .2s;
-}
-.product-card:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(15,23,42,.08)}
-.product-image{
-  width:100%;aspect-ratio:1;border-radius:8px;
-  background:linear-gradient(135deg,#f7fafc,#edf2f7);
-  display:flex;align-items:center;justify-content:center;
-  font-size:56px;position:relative;overflow:hidden;
-}
-.product-badge{
-  position:absolute;top:8px;left:8px;background:var(--brand-red);color:#fff;
-  font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px;
-}
-.product-name{font-size:13px;font-weight:500;color:var(--text-2);line-height:1.3;min-height:34px}
-.product-price{display:flex;flex-direction:column;gap:2px}
-.product-price .old{font-size:11px;color:var(--text-4);text-decoration:line-through}
-.product-price .now{font-size:18px;font-weight:700;color:var(--brand-red)}
-.product-unit{font-size:11px;color:var(--text-4)}
-.add-btn{
-  margin-top:auto;display:flex;align-items:center;justify-content:center;gap:6px;
-  background:var(--brand-red);color:#fff;border-radius:8px;padding:10px;
-  font-weight:600;font-size:13px;transition:background .2s;
-}
-.add-btn:hover{background:#b7112a}
-.add-btn:disabled{opacity:.7;cursor:default}
-
-/* ================= BUSCA ================= */
-.search-info{
-  max-width:var(--container);margin:0 auto;padding:0 24px 8px;
-  display:flex;align-items:center;gap:12px;font-size:14px;color:var(--text-3);flex-wrap:wrap;
-}
-.search-info[hidden]{display:none}
-.link-btn{color:var(--brand-red);font-weight:600;font-size:13px;text-decoration:underline}
-
-/* ================= NEWSLETTER ================= */
-.newsletter{background:var(--brand-blue);color:#fff;padding:32px 0}
-.newsletter-inner{
-  display:flex;align-items:center;gap:32px;
-  max-width:var(--container);margin:0 auto;padding:0 24px;
-}
-.newsletter-text{flex:1}
-.newsletter-text h2{font-size:20px;font-weight:600;margin-bottom:4px}
-.newsletter-text p{font-size:13px;opacity:.85}
-.newsletter-form{display:flex;gap:8px;flex:1;max-width:520px}
-.newsletter-form input{
-  flex:1;height:48px;border-radius:8px;border:none;
-  padding:0 16px;font-size:14px;color:var(--text);min-width:0;
-}
-.newsletter-form button{
-  height:48px;border-radius:8px;background:var(--brand-red-2);color:#fff;
-  padding:0 20px;font-weight:700;font-size:13px;white-space:nowrap;
-}
-.newsletter-form button:hover{background:#b7112a}
-@media(max-width:768px){
-  .newsletter-inner{flex-direction:column;align-items:stretch;gap:16px}
-  .newsletter-form{max-width:none}
-}
-
-/* ================= FOOTER ================= */
-.site-footer{background:#fff;color:var(--text-3);margin-top:24px}
-.footer-main{
-  max-width:var(--container);margin:0 auto;padding:8px 24px;
-  display:flex;flex-direction:column;gap:0;
-}
-.footer-section{
-  display:flex;flex-direction:column;gap:14px;
-  padding:28px 0;border-bottom:1px solid var(--border);
-}
-.footer-section:last-child{border-bottom:none}
-.footer-section h3{font-size:16px;font-weight:600;color:var(--text)}
-.footer-links{display:flex;flex-wrap:wrap;gap:20px;font-size:14px;font-weight:500}
-.contact-item{display:flex;align-items:center;gap:8px;color:inherit}
-a.contact-item:hover{text-decoration:underline}
-.contact-item .icon{width:16px;height:16px}
-.store-btn{
-  display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:8px;
-  background:var(--bg-2);border:1px solid var(--border);color:var(--text);
-  font-weight:600;font-size:14px;transition:transform .2s;
-}
-.store-btn:hover{transform:translateY(-2px)}
-.social-btn{
-  display:flex;align-items:center;justify-content:center;
-  width:44px;height:44px;border-radius:10px;background:var(--brand-blue);color:#fff;
-  transition:transform .2s;
-}
-.social-btn:hover{transform:translateY(-3px)}
-.footer-bottom{background:var(--brand-blue);color:#fff;padding:16px 24px}
-.footer-bottom-inner{
-  max-width:var(--container);margin:0 auto;
-  display:flex;align-items:center;justify-content:space-between;gap:16px;
-  font-size:13px;flex-wrap:wrap;
-}
-
-/* ================= WHATSAPP ================= */
-.whatsapp-float{
-  position:fixed;bottom:16px;left:16px;z-index:60;
-  width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;
-  display:flex;align-items:center;justify-content:center;
-  box-shadow:0 8px 20px rgba(37,211,102,.4);animation:pulse 2s infinite;
-}
-.whatsapp-float .icon{width:28px;height:28px}
-@keyframes pulse{
-  0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}
-  70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}
-  100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}
-}
-
-/* ================= RESPONSIVO ================= */
-@media(max-width:768px){
-  .header-main-inner{flex-wrap:wrap;gap:8px;padding:8px 12px}
-  .search{order:3;flex:1 1 100%;max-width:none}
-  .header-actions .label{display:none}
-  .header-actions .icon-sm{display:none}
-  .icon-btn{padding:10px}
-  .logo-mark{width:40px;height:40px;font-size:18px}
-  .logo-text strong{font-size:17px}
-  .logo-text small{display:none}
-  .nav-link{display:none}
-  .mega-menu{width:calc(100vw - 32px);left:0}
-  .mega-menu-grid{grid-template-columns:1fr 1fr}
-  .section-header{padding:0 16px}
-  .carousel-track{padding:4px 16px 16px}
-}
-@media(prefers-reduced-motion:reduce){
-  *{animation-duration:.01ms!important;transition-duration:.01ms!important}
-  html{scroll-behavior:auto}
-}
+:root{--b:#191982;--y:#FFDE21;--r:#d81634;--t:#1A202C;--g:#718096;--l:#E2E8F0;--bg:#f5f5f5;--w:1360px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{font-family:Poppins,system-ui,Arial,sans-serif;background:var(--bg);color:var(--t);line-height:1.4}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
+.in{max-width:var(--w);margin:0 auto;padding:0 16px}
+.top{background:var(--b);color:#fff;font-size:12px;padding:9px 0}.top .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.hd{position:sticky;top:0;z-index:40;background:var(--y)}.hm{display:flex;align-items:center;gap:14px;padding:8px 16px;max-width:var(--w);margin:auto}
+.logo{display:flex;align-items:center;gap:10px;color:var(--r)}.lm{width:46px;height:46px;border-radius:50%;background:var(--r);color:var(--y);display:grid;place-items:center;font-weight:700;font-size:22px}
+.lt{display:flex;flex-direction:column;line-height:1}.lt small{font-size:9px;letter-spacing:2px;text-transform:uppercase}.lt b{font-size:20px;letter-spacing:1px}
+.sr{flex:1;max-width:620px;display:flex}.sr input{flex:1;height:46px;border:1px solid var(--l);border-radius:12px 0 0 12px;padding:0 16px;outline:0;min-width:0}
+.sr button{width:52px;background:#fff;border-radius:0 12px 12px 0;border:1px solid var(--l);border-left:0}
+.ab{display:flex;gap:4px;margin-left:auto}.ib{padding:10px 12px;border-radius:10px;color:var(--r);font-weight:500;font-size:14px;position:relative;white-space:nowrap}.ib:hover{background:rgba(216,22,52,.1)}
+.cc{position:absolute;top:0;right:0;background:var(--r);color:#fff;font-size:10px;font-weight:700;min-width:18px;height:18px;border-radius:9px;display:grid;place-items:center}
+.nv{border-top:1px solid rgba(216,22,52,.15);overflow-x:auto;scrollbar-width:none}.nv .in{display:flex;gap:4px;padding:6px 16px;white-space:nowrap}
+.ch{padding:8px 14px;border-radius:99px;font-size:13px;font-weight:500;color:var(--r)}.ch:hover{background:rgba(216,22,52,.1)}.ch.on{background:var(--r);color:#fff}
+.hero{position:relative;overflow:hidden;color:#fff;min-height:300px}.sl{position:absolute;inset:0;display:flex;align-items:center;padding:40px 6vw;opacity:0;transition:opacity .6s}.sl.on{opacity:1;position:relative}
+.s0{background:linear-gradient(120deg,#191982,#3a3ac9)}.s1{background:linear-gradient(120deg,#a10f26,#d81634)}.s2{background:linear-gradient(120deg,#c9a800,#ffde21);color:#3a2d00}
+.sl div{max-width:560px}.tag{display:inline-block;background:rgba(255,255,255,.2);padding:4px 12px;border-radius:99px;font-size:12px;font-weight:600;text-transform:uppercase}
+.sl h1,.sl h2{font-size:32px;margin:10px 0}.btn{display:inline-block;background:#fff;color:var(--r);padding:12px 22px;border-radius:10px;font-weight:600;font-size:14px;margin-top:10px}.s2 .btn{background:var(--r);color:#fff}
+.dots{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:2}.dots i{width:10px;height:10px;border-radius:5px;background:rgba(255,255,255,.5);cursor:pointer}.dots i.on{background:#fff;width:26px}
+.sec{padding:22px 0}.sh{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}.sh h2{font-size:20px}
+.sh select{padding:8px 12px;border:1px solid var(--l);border-radius:8px;background:#fff}
+.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.pc{background:#fff;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;box-shadow:0 0 2px rgba(0,0,0,.15);transition:.2s}.pc:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(15,23,42,.1)}
+.pi{aspect-ratio:1;border-radius:8px;background:linear-gradient(135deg,#f7fafc,#edf2f7);display:grid;place-items:center;font-size:56px;position:relative;cursor:pointer}
+.bd{position:absolute;top:8px;left:8px;background:var(--r);color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px}
+.pn{font-size:13px;font-weight:500;min-height:34px;cursor:pointer}.old{font-size:11px;color:var(--g);text-decoration:line-through;display:block;min-height:16px}.now{font-size:18px;font-weight:700;color:var(--r)}.un{font-size:11px;color:var(--g)}
+.add{margin-top:auto;background:var(--r);color:#fff;border-radius:8px;padding:10px;font-weight:600;font-size:13px}.add:hover{background:#b7112a}
+.qt{display:inline-flex;align-items:center;border:1px solid var(--l);border-radius:8px;overflow:hidden}.qt button{width:30px;height:30px;font-size:16px;font-weight:700;color:var(--r)}.qt span{min-width:28px;text-align:center;font-size:14px}
+.emp{text-align:center;color:var(--g);padding:40px 0}
+.ov{position:fixed;inset:0;background:rgba(15,23,42,.55);z-index:60;display:none}.ov.on{display:block}
+.dr{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:#fff;z-index:70;transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column}.dr.on{transform:none}
+.dh{padding:16px;border-bottom:1px solid var(--l);display:flex;justify-content:space-between;align-items:center;font-weight:600}.db{flex:1;overflow:auto;padding:12px 16px}.df{padding:16px;border-top:1px solid var(--l);display:grid;gap:6px}
+.ci{display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--l);font-size:13px}.ci .e{font-size:30px;text-align:center}
+.rw{display:flex;justify-content:space-between;font-size:14px}.rw.t{font-weight:700;font-size:17px}
+.pri{background:var(--r);color:#fff;border-radius:10px;padding:13px;font-weight:600;width:100%;text-align:center}.pri:hover{background:#b7112a}.sec2{border:1px solid var(--l);border-radius:10px;padding:11px;font-weight:600;width:100%}
+.mo{position:fixed;inset:0;background:rgba(15,23,42,.55);z-index:80;display:none;align-items:center;justify-content:center;padding:12px;overflow:auto}.mo.on{display:flex}
+.box{background:#fff;border-radius:16px;width:min(520px,100%);max-height:94vh;overflow:auto;padding:22px;position:relative}.x{position:absolute;top:10px;right:14px;font-size:24px;color:var(--g)}
+.box h3{font-size:20px;margin-bottom:12px}.fm{display:grid;gap:10px}.fm label{font-size:12px;font-weight:600;color:var(--g);display:grid;gap:4px}
+.fm input,.fm select,.fm textarea{border:1px solid var(--l);border-radius:8px;padding:10px 12px;font-size:14px;outline:0;width:100%}.fm input:focus,.fm select:focus,.fm textarea:focus{border-color:var(--b)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tabs{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}.tabs button{padding:8px 14px;border-radius:99px;background:#edf2f7;font-size:13px;font-weight:500}.tabs button.on{background:var(--b);color:#fff}
+.er{color:var(--r);font-size:13px;min-height:18px}.lk{color:var(--r);font-weight:600;text-decoration:underline;font-size:13px}.card{border:1px solid var(--l);border-radius:10px;padding:12px;margin-bottom:10px;font-size:13px}
+.pd{display:grid;grid-template-columns:140px 1fr;gap:16px;align-items:center}.pd .pi{font-size:80px;cursor:default}
+.nl{background:var(--b);color:#fff;padding:28px 0}.nl .in{display:flex;gap:24px;align-items:center;flex-wrap:wrap}.nl form{display:flex;gap:8px;flex:1;min-width:260px;max-width:520px}.nl input{flex:1;height:46px;border-radius:8px;border:0;padding:0 14px;min-width:0;color:var(--t)}.nl button{height:46px;border-radius:8px;background:#d80929;color:#fff;padding:0 18px;font-weight:700;font-size:13px}
+footer{background:#fff;margin-top:24px}.fs{padding:22px 0;border-bottom:1px solid var(--l)}.fs h3{font-size:16px;margin-bottom:10px}.fl{display:flex;flex-wrap:wrap;gap:20px;font-size:14px}
+.fb{background:var(--b);color:#fff;padding:14px 0;font-size:13px}.fb .in{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.wa{position:fixed;bottom:16px;left:16px;z-index:50;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;font-size:28px;box-shadow:0 8px 20px rgba(37,211,102,.4)}
+.ts{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(30px);background:#1A202C;color:#fff;padding:12px 20px;border-radius:10px;z-index:99;opacity:0;transition:.3s;font-size:14px;pointer-events:none}.ts.on{opacity:1;transform:translateX(-50%)}
+@media(max-width:768px){.hm{flex-wrap:wrap}.sr{order:3;flex:1 1 100%;max-width:none}.ib .lb{display:none}.lt small{display:none}.sl h1,.sl h2{font-size:24px}.gr{grid-template-columns:repeat(2,1fr)}.pd{grid-template-columns:1fr;text-align:center}.g2{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-
-<!-- SVG SPRITE -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
-  <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></symbol>
-  <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></symbol>
-  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
-  <symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></symbol>
-  <symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></symbol>
-  <symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></symbol>
-  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></symbol>
-  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
-  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
-  <symbol id="i-whatsapp" viewBox="0 0 448 512" fill="currentColor"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6z"/></symbol>
-  <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M3 2.5v19c0 .4.4.7.8.5l11.5-9.5c.2-.2.2-.5 0-.6L3.8 2c-.4-.3-.8 0-.8.5z"/></symbol>
-  <symbol id="i-apple" viewBox="0 0 24 24" fill="currentColor"><path d="M16.365 1.43c0 1.14-.42 2.2-1.25 3.17-.99 1.16-2.19 1.83-3.49 1.73-.02-.14-.03-.28-.03-.43 0-1.1.48-2.27 1.33-3.2.43-.47.97-.86 1.63-1.17.65-.3 1.27-.47 1.85-.5.01.13.02.27.02.4zm4.02 16.32c-.32.74-.7 1.42-1.15 2.05-.61.87-1.1 1.47-1.49 1.8-.6.55-1.24.83-1.93.85-.49 0-1.09-.14-1.78-.43-.7-.29-1.34-.43-1.92-.43-.61 0-1.27.14-1.98.43-.71.29-1.27.44-1.7.46-.66.03-1.32-.26-1.97-.87-.42-.36-.94-.98-1.55-1.87-.66-.95-1.2-2.05-1.62-3.3-.45-1.36-.68-2.68-.68-3.96 0-1.46.32-2.72.95-3.78.5-.85 1.16-1.52 1.99-2.01.83-.49 1.72-.74 2.69-.76.52 0 1.2.16 2.05.47.85.31 1.39.47 1.63.47.18 0 .79-.19 1.83-.56.98-.35 1.81-.49 2.48-.43 1.83.15 3.2.87 4.11 2.16-1.64 1-2.45 2.39-2.43 4.18.01 1.39.52 2.55 1.51 3.47.45.43.95.76 1.51.99-.12.35-.25.68-.38 1z"/></symbol>
-  <symbol id="i-facebook" viewBox="0 0 320 512" fill="currentColor"><path d="M80 299.3V512H196V299.3h86l15.7-97.3H196V137.3c0-26.6 8.5-44.7 46.8-44.7H303V5.7C288.9 3.9 261.8 1 230 1c-71.4 0-120 43.6-120 123.6v77.4H25.4v97.3H80z"/></symbol>
-  <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></symbol>
-</svg>
-
-<!-- TOPBAR -->
-<div class="topbar">
-  <div class="topbar-inner">
-    <div class="store-info">
-      <span class="prefix">Você está navegando em:</span>
-      <b>Supermercado Itambé — Rua Exemplo, 123, Taubaté - SP</b>
-    </div>
-    <div class="topbar-links">
-      <a href="#horarios"><svg class="icon"><use href="#i-clock"/></svg><span>Horários de atendimento</span></a>
-      <span class="topbar-phone"><svg class="icon"><use href="#i-phone"/></svg>(12) 3632-0000</span>
-    </div>
-  </div>
-</div>
-
-<!-- HEADER -->
-<div class="header-sticky">
-  <div class="header-main">
-    <div class="header-main-inner">
-      <a class="logo" href="./" aria-label="Supermercado Itambé - Início">
-        <span class="logo-mark">I</span>
-        <span class="logo-text"><small>Supermercado</small><strong>ITAMBÉ</strong></span>
-      </a>
-
-      <form class="search" data-search-form role="search">
-        <input type="search" placeholder="Busque pelo produto" aria-label="Buscar produto" data-search-input autocomplete="off" />
-        <button type="submit" aria-label="Buscar"><svg class="icon"><use href="#i-search"/></svg></button>
-      </form>
-
-      <div class="header-actions">
-        <div class="nav-item">
-          <button class="icon-btn" id="account-toggle" aria-expanded="false" aria-haspopup="true">
-            <svg class="icon"><use href="#i-user"/></svg>
-            <span class="label">Minha conta</span>
-            <svg class="icon icon-sm"><use href="#i-chevron-down"/></svg>
-          </button>
-          <div class="dropdown-menu" id="account-menu">
-            <a href="#">Entrar</a>
-            <a href="#">Criar conta</a>
-            <a href="#">Meus pedidos</a>
-            <a href="#">Meus endereços</a>
-          </div>
-        </div>
-        <button class="icon-btn" aria-label="Carrinho">
-          <svg class="icon"><use href="#i-cart"/></svg>
-          <span class="cart-count" id="cart-count">0</span>
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <nav class="header-nav">
-    <div class="header-nav-inner">
-      <div class="nav-item">
-        <button class="nav-categories" id="categories-toggle" aria-expanded="false" aria-haspopup="true">
-          <svg class="icon"><use href="#i-menu"/></svg>
-          <span>Categorias</span>
-          <svg class="icon icon-sm"><use href="#i-chevron-down"/></svg>
-        </button>
-        <div class="mega-menu" id="mega-menu">
-          <div class="mega-menu-grid">
-            <a href="#ofertas"><span>🏷️</span> Promoções</a>
-            <a href="#"><span>🥩</span> Açougue</a>
-            <a href="#"><span>🥖</span> Padaria</a>
-            <a href="#"><span>💄</span> Perfumaria e Higiene</a>
-            <a href="#"><span>🐾</span> Pet Shop</a>
-            <a href="#"><span>💊</span> Medicamentos</a>
-            <a href="#"><span>🛒</span> Mercearia</a>
-            <a href="#"><span>🧹</span> Limpeza</a>
-            <a href="#"><span>🔌</span> Eletrodomésticos</a>
-            <a href="#"><span>❄️</span> Congelados</a>
-            <a href="#"><span>🍽️</span> Bazar</a>
-            <a href="#"><span>🥤</span> Bebidas</a>
-            <a href="#"><span>🚗</span> Automotivo</a>
-            <a href="#"><span>🥬</span> Hortifruti</a>
-            <a href="#"><span>⛺</span> Camping</a>
-            <a href="#"><span>📦</span> Diversos</a>
-            <a href="#"><span>🧊</span> Geladeira</a>
-            <a href="#"><span>🧈</span> Laticínios</a>
-            <a href="#"><span>🏠</span> Utilidades Domésticas</a>
-          </div>
-        </div>
-      </div>
-      <a class="nav-link" href="#ofertas">Ofertas</a>
-      <a class="nav-link" href="#departamentos">Departamentos</a>
-      <a class="nav-link" href="#horarios">Entrega</a>
-    </div>
-  </nav>
-</div>
-
-<!-- HERO -->
-<section class="hero" aria-label="Destaques">
-  <div class="hero-track">
-    <div class="hero-slide hero-slide--blue">
-      <div class="hero-content">
-        <span class="hero-tag">Bem-vindo</span>
-        <h1>Supermercado Itambé</h1>
-        <p>Compre online e receba em casa em Taubaté e região.</p>
-        <a href="#ofertas" class="hero-btn">Ver ofertas</a>
-      </div>
-    </div>
-    <div class="hero-slide hero-slide--red">
-      <div class="hero-content">
-        <span class="hero-tag">Ofertas da semana</span>
-        <h2>Descontos em mais de 500 produtos</h2>
-        <p>Preços especiais válidos enquanto durarem os estoques.</p>
-        <a href="#ofertas" class="hero-btn">Aproveitar agora</a>
-      </div>
-    </div>
-    <div class="hero-slide hero-slide--yellow">
-      <div class="hero-content">
-        <span class="hero-tag">Entrega rápida</span>
-        <h2>Receba em até 2 horas</h2>
-        <p>Entregamos em Taubaté e bairros selecionados.</p>
-        <a href="#horarios" class="hero-btn">Saiba mais</a>
-      </div>
-    </div>
-  </div>
-  <button class="hero-arrow prev" aria-label="Anterior"><svg class="icon"><use href="#i-chevron-left"/></svg></button>
-  <button class="hero-arrow next" aria-label="Próximo"><svg class="icon"><use href="#i-chevron-right"/></svg></button>
-  <div class="hero-dots">
-    <button class="hero-dot active" aria-label="Slide 1"></button>
-    <button class="hero-dot" aria-label="Slide 2"></button>
-    <button class="hero-dot" aria-label="Slide 3"></button>
-  </div>
+<div class="top"><div class="in"><span>Você está navegando em: <b id="addr"></b></span><span><a href="#horarios">🕒 Horários</a> &nbsp; 📞 <span id="ph"></span></span></div></div>
+<header class="hd">
+ <div class="hm">
+  <a class="logo" href="./"><span class="lm">I</span><span class="lt"><small>Supermercado</small><b>ITAMBÉ</b></span></a>
+  <form class="sr" onsubmit="return busca(event)"><input id="q" type="search" placeholder="Busque pelo produto" autocomplete="off" oninput="V.q=this.value;grid()"><button aria-label="Buscar">🔍</button></form>
+  <div class="ab"><button class="ib" id="acc" onclick="conta()">👤 <span class="lb" id="accl">Entrar</span></button><button class="ib" onclick="dr(1)" aria-label="Carrinho">🛒<span class="cc" id="cc">0</span></button></div>
+ </div>
+ <nav class="nv"><div class="in" id="nav"></div></nav>
+</header>
+<section class="hero" id="hero">
+ <div class="sl s0 on"><div><span class="tag">Bem-vindo</span><h1>Supermercado Itambé</h1><p>Compre online e receba em casa em Taubaté e região.</p><a class="btn" href="#vitrine">Ver produtos</a></div></div>
+ <div class="sl s1"><div><span class="tag">Ofertas da semana</span><h2>Preços especiais em vários produtos</h2><p>Válidos enquanto durarem os estoques.</p><a class="btn" href="#vitrine" onclick="cat('promo')">Aproveitar agora</a></div></div>
+ <div class="sl s2"><div><span class="tag">Entrega</span><h2>Entregamos em Taubaté</h2><p id="entr"></p><a class="btn" href="#horarios">Saiba mais</a></div></div>
+ <div class="dots"><i class="on"></i><i></i><i></i></div>
 </section>
-
-<!-- DEPARTAMENTOS -->
-<section class="section" id="departamentos">
-  <div class="section-header">
-    <h2 class="section-title">Departamentos</h2>
-    <a class="section-link" href="#categories-toggle" onclick="document.getElementById('categories-toggle').click(); return false;">Ver todos</a>
-  </div>
-  <div class="carousel" data-carousel>
-    <button class="carousel-arrow prev" data-prev aria-label="Anterior"><svg class="icon"><use href="#i-chevron-left"/></svg></button>
-    <div class="carousel-track">
-      <a class="dept-card" href="#ofertas"><span class="dept-icon">🏷️</span><span class="dept-name">Promoções</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">🥩</span><span class="dept-name">Açougue</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">🥖</span><span class="dept-name">Padaria</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">💄</span><span class="dept-name">Perfumaria e Higiene</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">🐾</span><span class="dept-name">Pet Shop</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">💊</span><span class="dept-name">Medicamentos</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">🛒</span><span class="dept-name">Mercearia</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">🧹</span><span class="dept-name">Limpeza</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">🔌</span><span class="dept-name">Eletrodomésticos</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">❄️</span><span class="dept-name">Congelados</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">🍽️</span><span class="dept-name">Bazar</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">🥤</span><span class="dept-name">Bebidas</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">🚗</span><span class="dept-name">Automotivo</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">🥬</span><span class="dept-name">Hortifruti</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">⛺</span><span class="dept-name">Camping</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">📦</span><span class="dept-name">Diversos</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">🧊</span><span class="dept-name">Geladeira</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">🧈</span><span class="dept-name">Laticínios e Derivados</span></a>
-      <a class="dept-card" href="#"><span class="dept-icon">🏠</span><span class="dept-name">Utilidades Domésticas</span></a>
-    </div>
-    <button class="carousel-arrow next" data-next aria-label="Próximo"><svg class="icon"><use href="#i-chevron-right"/></svg></button>
-  </div>
-</section>
-
-<!-- RESULTADO DE BUSCA -->
-<div id="search-results-info" class="search-info" hidden>
-  <span id="search-results-text"></span>
-  <button id="clear-search" class="link-btn">Limpar busca</button>
-</div>
-
-<!-- OFERTAS -->
-<section class="section" id="ofertas" data-products-section>
-  <div class="section-header">
-    <h2 class="section-title">Ofertas da Semana</h2>
-    <a class="section-link" href="#">Ver todas</a>
-  </div>
-  <div class="carousel" data-carousel>
-    <button class="carousel-arrow prev" data-prev aria-label="Anterior"><svg class="icon"><use href="#i-chevron-left"/></svg></button>
-    <div class="carousel-track">
-      <article class="product-card" data-name="Arroz Branco Tipo 1 5kg"><div class="product-image">🍚<span class="product-badge">-17%</span></div><h3 class="product-name">Arroz Branco Tipo 1 5kg</h3><div class="product-price"><span class="old">R$ 29,90</span><span class="now">R$ 24,90</span></div><span class="product-unit">Unidade</span><button class="add-btn">Adicionar</button></article>
-      <article class="product-card" data-name="Feijão Carioca 1kg"><div class="product-image">🫘<span class="product-badge">-17%</span></div><h3 class="product-name">Feijão Carioca 1kg</h3><div class="product-price"><span class="old">R$ 8,99</span><span class="now">R$ 7,49</span></div><span class="product-unit">Unidade</span><button class="add-btn">Adicionar</button></article>
-      <article class="product-card" data-name="Óleo de Soja 900ml"><div class="product-image">🫗<span class="product-badge">-15%</span></div><h3 class="product-name">Óleo de Soja 900ml</h3><div class="product-price"><span class="old">R$ 7,99</span><span class="now">R$ 6,79</span></div><span class="product-unit">Unidade</span><button class="add-btn">Adicionar</button></article>
-      <article class="product-card" data-name="Café Torrado e Moído 500g"><div class="product-image">☕<span class="product-badge">-15%</span></div><h3 class="product-name">Café Torrado e Moído 500g</h3><div class="product-price"><span class="old">R$ 19,90</span><span class="now">R$ 16,90</span></div><span class="product-unit">Unidade</span><button class="add-btn">Adicionar</button></article>
-      <article class="product-card" data-name="Leite Integral 1L"><div class="product-image">🥛<span class="product-badge">-17%</span></div><h3 class="product-name">Leite Integral 1L</h3><div class="product-price"><span class="old">R$ 5,99</span><span class="now">R$ 4,99</span></div><span class="product-unit">Unidade</span><button class="add-btn">Adicionar</button></article>
-      <article class="product-card" data-name="Açúcar Refinado 1kg"><div class="product-image">🍬<span class="product-badge">-18%</span></div><h3 class="product-name">Açúcar Refinado 1kg</h3><div class="product-price"><span class="old">R$ 5,49</span><span class="now">R$ 4,49</span></div><span class="product-unit">Unidade</span><button class="add-btn">Adicionar</button></article>
-      <article class="product-card" data-name="Macarrão Espaguete 500g"><div class="product-image">🍝<span class="product-badge">-20%</span></div><h3 class="product-name">Macarrão Espaguete 500g</h3><div class="product-price"><span class="old">R$ 4,99</span><span class="now">R$ 3,99</span></div><span class="product-unit">Unidade</span><button class="add-btn">Adicionar</button></article>
-      <article class="product-card" data-name="Detergente 500ml"><div class="product-image">🧴<span class="product-badge">-24%</span></div><h3 class="product-name">Detergente 500ml</h3><div class="product-price"><span class="old">R$ 3,29</span><span class="now">R$ 2,49</span></div><span class="product-unit">Unidade</span><button class="add-btn">Adicionar</button></article>
-    </div>
-    <button class="carousel-arrow next" data-next aria-label="Próximo"><svg class="icon"><use href="#i-chevron-right"/></svg></button>
-  </div>
-</section>
-
-<!-- MAIS VENDIDOS -->
-<section class="section" id="mais-vendidos" data-products-section>
-  <div class="section-header">
-    <h2 class="section-title">Mais Vendidos</h2>
-    <a class="section-link" href="#">Ver todos</a>
-  </div>
-  <div class="carousel" data-carousel>
-    <button class="carousel-arrow prev" data-prev aria-label="Anterior"><svg class="icon"><use href="#i-chevron-left"/></svg></button>
-    <div class="carousel-track">
-      <article class="product-card" data-name="Frango Inteiro Congelado kg"><div class="product-image">🍗</div><h3 class="product-name">Frango Inteiro Congelado</h3><div class="product-price"><span class="now">R$ 12,90</span></div><span class="product-unit">por kg</span><button class="add-btn">Adicionar</button></article>
-      <article class="product-card" data-name="Banana Prata kg"><div class="product-image">🍌</div><h3 class="product-name">Banana Prata</h3><div class="product-price"><span class="now">R$ 5,99</span></div><span class="product-unit">por kg</span><button class="add-btn">Adicionar</button></article>
-      <article class="product-card" data-name="Pão de Forma 500g"><div class="product-image">🍞</div><h3 class="product-name">Pão de Forma 500g</h3><div class="product-price"><span class="now">R$ 7,29</span></div><span class="product-unit">Unidade</span><button class="add-btn">Adicionar</button></article>
-      <article class="product-card" data-name="Refrigerante Cola 2L"><div class="product-image">🥤</div><h3 class="product-name">Refrigerante Cola 2L</h3><div class="product-price"><span class="now">R$ 8,99</span></div><span class="product-unit">Unidade</span><button class="add-btn">Adicionar</button></article>
-      <article class="product-card" data-name="Queijo Mussarela kg"><div class="product-image">🧀</div><h3 class="product-name">Queijo Mussarela</h3><div class="product-price"><span class="now">R$ 39,90</span></div><span class="product-unit">por kg</span><button class="add-btn">Adicionar</button></article>
-      <article class="product-card" data-name="Ovos Brancos Dúzia"><div class="product-image">🥚</div><h3 class="product-name">Ovos Brancos — Dúzia</h3><div class="product-price"><span class="now">R$ 9,90</span></div><span class="product-unit">Dúzia</span><button class="add-btn">Adicionar</button></article>
-      <article class="product-card" data-name="Papel Higiênico 12 rolos"><div class="product-image">🧻</div><h3 class="product-name">Papel Higiênico 12 rolos</h3><div class="product-price"><span class="now">R$ 18,90</span></div><span class="product-unit">Pacote</span><button class="add-btn">Adicionar</button></article>
-      <article class="product-card" data-name="Sabonete 90g"><div class="product-image">🧼</div><h3 class="product-name">Sabonete 90g</h3><div class="product-price"><span class="now">R$ 2,99</span></div><span class="product-unit">Unidade</span><button class="add-btn">Adicionar</button></article>
-    </div>
-    <button class="carousel-arrow next" data-next aria-label="Próximo"><svg class="icon"><use href="#i-chevron-right"/></svg></button>
-  </div>
-</section>
-
-<!-- NEWSLETTER -->
-<section class="newsletter">
-  <div class="newsletter-inner">
-    <div class="newsletter-text">
-      <h2>Aproveite as nossas promoções!</h2>
-      <p>Cadastre seu e-mail e receba ofertas exclusivas.</p>
-    </div>
-    <form class="newsletter-form" data-newsletter-form>
-      <input type="email" placeholder="Digite o seu e-mail" required maxlength="230" aria-label="E-mail" />
-      <button type="submit">QUERO RECEBER</button>
-    </form>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="site-footer">
-  <div class="footer-main">
-    <div class="footer-section">
-      <h3>Atendimento</h3>
-      <div class="footer-links">
-        <span class="contact-item"><svg class="icon"><use href="#i-phone"/></svg>(12) 3632-0000</span>
-        <a class="contact-item" href="https://api.whatsapp.com/send?phone=5512900000000" target="_blank" rel="noopener"><svg class="icon"><use href="#i-whatsapp"/></svg>(12) 90000-0000</a>
-        <a class="contact-item" href="mailto:contato@itambe.example"><svg class="icon"><use href="#i-mail"/></svg>contato@itambe.example</a>
-      </div>
-    </div>
-
-    <div class="footer-section" id="horarios">
-      <h3>Horários de atendimento</h3>
-      <div class="footer-links">
-        <span class="contact-item"><svg class="icon"><use href="#i-clock"/></svg>Seg. a Sáb.: 7h às 22h</span>
-        <span class="contact-item"><svg class="icon"><use href="#i-clock"/></svg>Domingo: 7h às 14h</span>
-      </div>
-    </div>
-
-    <div class="footer-section">
-      <h3>Baixe o app</h3>
-      <div class="footer-links">
-        <a class="store-btn" href="#" target="_blank" rel="noopener"><svg class="icon"><use href="#i-play"/></svg>Google Play</a>
-        <a class="store-btn" href="#" target="_blank" rel="noopener"><svg class="icon"><use href="#i-apple"/></svg>App Store</a>
-      </div>
-    </div>
-
-    <div class="footer-section">
-      <h3>Siga nossas redes sociais</h3>
-      <div class="footer-links">
-        <a class="social-btn" href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon"><use href="#i-facebook"/></svg></a>
-        <a class="social-btn" href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="#i-instagram"/></svg></a>
-      </div>
-    </div>
-  </div>
-
-  <div class="footer-bottom">
-    <div class="footer-bottom-inner">
-      <span>© <span id="year"></span> Supermercado Itambé — Taubaté/SP</span>
-      <span>CNPJ 00.000.000/0001-00</span>
-    </div>
-  </div>
+<section class="sec" id="vitrine"><div class="in">
+ <div class="sh"><h2 id="vt">Todos os produtos</h2><select id="so" onchange="V.s=this.value;grid()"><option value="">Ordenar</option><option value="a">Menor preço</option><option value="d">Maior preço</option><option value="n">Nome (A-Z)</option></select></div>
+ <div class="gr" id="gr"></div>
+</div></section>
+<section class="nl"><div class="in"><div style="flex:1"><h2 style="font-size:20px">Aproveite as nossas promoções!</h2><p style="font-size:13px;opacity:.85">Cadastre seu e-mail e receba ofertas exclusivas.</p></div>
+ <form onsubmit="return news(event)"><input type="email" id="ne" placeholder="Digite o seu e-mail" required><button>QUERO RECEBER</button></form></div></section>
+<footer>
+ <div class="in">
+  <div class="fs"><h3>Atendimento</h3><div class="fl"><span id="f1"></span><a id="f2" target="_blank" rel="noopener"></a><a id="f3"></a></div></div>
+  <div class="fs" id="horarios"><h3>Horários de atendimento</h3><div class="fl"><span>🕒 Seg. a Sáb.: 7h às 22h</span><span>🕒 Domingo: 7h às 14h</span></div></div>
+ </div>
+ <div class="fb"><div class="in"><span>© <span id="yr"></span> Supermercado Itambé — Taubaté/SP</span><span id="cnpj"></span></div></div>
 </footer>
-
-<!-- WHATSAPP FLOAT -->
-<a class="whatsapp-float" href="https://api.whatsapp.com/send?phone=5512900000000" target="_blank" rel="noopener" aria-label="Fale conosco no WhatsApp">
-  <svg class="icon"><use href="#i-whatsapp"/></svg>
-</a>
-
+<a class="wa" id="waf" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<div class="ov" id="ov" onclick="dr(0)"></div>
+<aside class="dr" id="dr"><div class="dh"><span>🛒 Meu carrinho</span><button onclick="dr(0)" style="font-size:22px">✕</button></div><div class="db" id="cb"></div><div class="df" id="cf"></div></aside>
+<div class="mo" id="mo" onclick="if(event.target==this)cm()"><div class="box" id="mb"></div></div>
+<div class="ts" id="ts"></div>
 <script>
-(function () {
-  'use strict';
-
-  /* HERO */
-  var heroTrack = document.querySelector('.hero-track');
-  if (heroTrack) {
-    var slides = Array.prototype.slice.call(heroTrack.children);
-    var dots = document.querySelectorAll('.hero-dot');
-    var idx = 0, timer = null;
-    function go(n) {
-      idx = (n + slides.length) % slides.length;
-      heroTrack.style.transform = 'translateX(-' + (idx * 100) + '%)';
-      dots.forEach(function(d, i){ d.classList.toggle('active', i === idx); });
-    }
-    function next(){ go(idx + 1); }
-    function start(){ stop(); timer = setInterval(next, 6000); }
-    function stop(){ if (timer) { clearInterval(timer); timer = null; } }
-    document.querySelectorAll('.hero-arrow.next').forEach(function(b){ b.addEventListener('click', function(){ next(); start(); }); });
-    document.querySelectorAll('.hero-arrow.prev').forEach(function(b){ b.addEventListener('click', function(){ go(idx - 1); start(); }); });
-    dots.forEach(function(d, i){ d.addEventListener('click', function(){ go(i); start(); }); });
-    var hero = document.querySelector('.hero');
-    hero.addEventListener('mouseenter', stop);
-    hero.addEventListener('mouseleave', start);
-    start();
-  }
-
-  /* CARROSSÉIS */
-  document.querySelectorAll('[data-carousel]').forEach(function(carousel){
-    var track = carousel.querySelector('.carousel-track');
-    var prev = carousel.querySelector('[data-prev]');
-    var next = carousel.querySelector('[data-next]');
-    if (!track) return;
-    var step = function(){ return Math.max(track.clientWidth * 0.8, 240); };
-    if (prev) prev.addEventListener('click', function(){ track.scrollBy({ left: -step(), behavior: 'smooth' }); });
-    if (next) next.addEventListener('click', function(){ track.scrollBy({ left:  step(), behavior: 'smooth' }); });
-  });
-
-  /* DROPDOWNS */
-  function setupDropdown(btnSel, panelSel) {
-    var btn = document.querySelector(btnSel);
-    var panel = document.querySelector(panelSel);
-    if (!btn || !panel) return;
-    btn.addEventListener('click', function(e){
-      e.stopPropagation();
-      var open = panel.classList.toggle('open');
-      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-    document.addEventListener('click', function(e){
-      if (!panel.contains(e.target) && !btn.contains(e.target)) {
-        panel.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-      }
-    });
-    document.addEventListener('keydown', function(e){
-      if (e.key === 'Escape') {
-        panel.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-      }
-    });
-  }
-  setupDropdown('#categories-toggle', '#mega-menu');
-  setupDropdown('#account-toggle', '#account-menu');
-
-  /* CARRINHO */
-  var cartCount = 0;
-  var cartEl = document.getElementById('cart-count');
-  document.querySelectorAll('.add-btn').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      cartCount++;
-      if (cartEl) {
-        cartEl.textContent = cartCount;
-        cartEl.classList.add('bump');
-        setTimeout(function(){ cartEl.classList.remove('bump'); }, 300);
-      }
-      var original = btn.textContent;
-      btn.textContent = '✓ Adicionado';
-      btn.disabled = true;
-      setTimeout(function(){ btn.textContent = original; btn.disabled = false; }, 900);
-    });
-  });
-
-  /* BUSCA */
-  var searchInputs = document.querySelectorAll('[data-search-input]');
-  var searchForms = document.querySelectorAll('[data-search-form]');
-  var resultsInfo = document.getElementById('search-results-info');
-  var resultsText = document.getElementById('search-results-text');
-  var clearBtn = document.getElementById('clear-search');
-  var productSections = document.querySelectorAll('[data-products-section]');
-
-  function normalize(s){
-    return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  }
-  function runSearch(q){
-    var term = normalize(q.trim());
-    var total = 0;
-    document.querySelectorAll('.product-card').forEach(function(card){
-      var name = normalize(card.getAttribute('data-name') || '');
-      var match = !term || name.indexOf(term) !== -1;
-      card.style.display = match ? '' : 'none';
-      if (match) total++;
-    });
-    productSections.forEach(function(sec){
-      var track = sec.querySelector('.carousel-track');
-      var visible = track ? Array.prototype.some.call(track.children, function(c){ return c.style.display !== 'none'; }) : true;
-      sec.style.display = visible ? '' : 'none';
-    });
-    if (resultsInfo) {
-      if (term) {
-        resultsInfo.hidden = false;
-        resultsText.textContent = total === 0
-          ? 'Nenhum produto encontrado para "' + q + '".'
-          : total + ' produto' + (total > 1 ? 's' : '') + ' encontrado' + (total > 1 ? 's' : '') + ' para "' + q + '".';
-      } else {
-        resultsInfo.hidden = true;
-      }
-    }
-    if (term) {
-      var ofertas = document.getElementById('ofertas');
-      if (ofertas) ofertas.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  }
-  searchForms.forEach(function(f){
-    f.addEventListener('submit', function(e){
-      e.preventDefault();
-      var input = f.querySelector('input');
-      runSearch(input.value);
-    });
-  });
-  searchInputs.forEach(function(inp){
-    inp.addEventListener('input', function(){ if (inp.value === '') runSearch(''); });
-  });
-  if (clearBtn) {
-    clearBtn.addEventListener('click', function(){
-      searchInputs.forEach(function(i){ i.value = ''; });
-      runSearch('');
-    });
-  }
-
-  /* NEWSLETTER */
-  document.querySelectorAll('[data-newsletter-form]').forEach(function(f){
-    f.addEventListener('submit', function(e){
-      e.preventDefault();
-      var input = f.querySelector('input');
-      var btn = f.querySelector('button');
-      if (input.value.indexOf('@') === -1) { input.focus(); return; }
-      btn.textContent = 'Inscrito ✓';
-      input.value = '';
-      setTimeout(function(){ btn.textContent = 'QUERO RECEBER'; }, 2500);
-    });
-  });
-
-  /* ANO */
-  var yearEl = document.getElementById('year');
-  if (yearEl) yearEl.textContent = new Date().getFullYear();
-
+'use strict';
+/* ===== CONFIGURAÇÃO — edite aqui ===== */
+const C={addr:'Rua Exemplo, 123, Taubaté - SP',phone:'(12) 3632-0000',wa:'5512900000000',waL:'(12) 90000-0000',email:'contato@itambe.example',cnpj:'CNPJ 00.000.000/0001-00',fee:7.9,free:150,min:30};
+const CATS=[['promo','🏷️','Promoções'],['merc','🛒','Mercearia'],['acou','🥩','Açougue'],['pad','🥖','Padaria'],['hort','🥬','Hortifruti'],['lat','🧈','Laticínios'],['beb','🥤','Bebidas'],['limp','🧹','Limpeza'],['higi','💄','Perfumaria e Higiene'],['pet','🐾','Pet Shop'],['cong','❄️','Congelados']];
+/* categoria|emoji|nome|preço|preço antigo (opcional)|unidade */
+const PR=`merc|🍚|Arroz Branco Tipo 1 5kg|24.90|29.90|un
+merc|🫘|Feijão Carioca 1kg|7.49|8.99|un
+merc|🍝|Macarrão Espaguete 500g|3.99|4.99|un
+merc|🍬|Açúcar Refinado 1kg|4.49|5.49|un
+merc|☕|Café Torrado e Moído 500g|16.90|19.90|un
+merc|🌾|Farinha de Trigo 1kg|5.29||un
+merc|🍅|Molho de Tomate 340g|2.79||un
+merc|🧂|Sal Refinado 1kg|2.49||un
+merc|🫗|Óleo de Soja 900ml|6.79|7.99|un
+acou|🍗|Frango Inteiro Congelado|12.90||kg
+acou|🍗|Coxa e Sobrecoxa|11.90|13.90|kg
+acou|🥩|Carne Moída|34.90||kg
+acou|🌭|Linguiça Toscana|21.90||kg
+acou|🥩|Bife de Alcatra|59.90||kg
+pad|🥖|Pão Francês|14.90||kg
+pad|🍞|Pão de Forma 500g|7.29||un
+pad|🍰|Bolo de Fubá|9.90||un
+pad|🍪|Biscoito Recheado 130g|2.99||un
+hort|🍌|Banana Prata|5.99||kg
+hort|🍅|Tomate|7.90|9.50|kg
+hort|🥔|Batata|5.49||kg
+hort|🧅|Cebola|4.99||kg
+hort|🍎|Maçã|9.90||kg
+hort|🥬|Alface|3.49||un
+lat|🥛|Leite Integral 1L|4.99|5.99|un
+lat|🧀|Queijo Mussarela|39.90||kg
+lat|🥣|Iogurte Natural 170g|2.99||un
+lat|🧈|Manteiga 200g|12.90||un
+lat|🥚|Ovos Brancos — Dúzia|9.90||dz
+beb|🥤|Refrigerante Cola 2L|8.99||un
+beb|🍇|Suco de Uva 1L|7.49||un
+beb|💧|Água Mineral 1,5L|2.49||un
+beb|🍺|Cerveja Lata 350ml|3.99|4.49|un
+limp|🧴|Detergente 500ml|2.49|3.29|un
+limp|🧺|Sabão em Pó 1kg|12.90||un
+limp|🧪|Água Sanitária 1L|4.29||un
+limp|🧻|Papel Toalha 2un|6.90||un
+limp|🧹|Desinfetante 500ml|4.90||un
+higi|🧻|Papel Higiênico 12 rolos|18.90||pct
+higi|🧼|Sabonete 90g|2.99||un
+higi|🧴|Shampoo 350ml|11.90|13.90|un
+higi|🪥|Creme Dental 90g|3.49||un
+pet|🐶|Ração para Cães Adultos 1kg|14.90||un
+pet|🐱|Ração para Gatos 1kg|17.90||un
+cong|🍕|Pizza Congelada 460g|16.90||un
+cong|🍔|Hambúrguer 672g|19.90|22.90|un
+cong|🍨|Sorvete 1,5L|18.90||un`.split('\n').map((l,i)=>{const[c,e,n,p,o,u]=l.split('|');return{id:i+1,c,e,n,p:+p,o:+o||0,u}});
+const UN={un:'Unidade',kg:'por kg',dz:'Dúzia',pct:'Pacote'};
+/* ===== utilidades ===== */
+const $=s=>document.querySelector(s),brl=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ld=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}};
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const P=id=>PR.find(p=>p.id===id);
+let V={cat:'all',q:'',s:''},cart=ld('itb_cart',{}),tm;
+function toast(t){const e=$('#ts');e.textContent=t;e.classList.add('on');clearTimeout(tm);tm=setTimeout(()=>e.classList.remove('on'),2400)}
+async function hash(s){try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('itb:'+s));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}catch(e){return btoa(unescape(encodeURIComponent('itb:'+s)))}}
+/* ===== vitrine ===== */
+function nav(){$('#nav').innerHTML=[['all','🏠','Todas'],...CATS].map(c=>`<button class="ch ${V.cat===c[0]?'on':''}" onclick="cat('${c[0]}')">${c[1]} ${c[2]}</button>`).join('')}
+function cat(c){V.cat=c;V.q='';$('#q').value='';nav();grid();if(event&&event.type=='click'&&!String(event.target.href||'').includes('#'))$('#vitrine').scrollIntoView()}
+function busca(e){e.preventDefault();V.q=$('#q').value;V.cat='all';nav();grid();$('#vitrine').scrollIntoView();return false}
+const nz=s=>(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function grid(){
+ let l=PR.filter(p=>V.cat==='all'||(V.cat==='promo'?p.o>0:p.c===V.cat));
+ if(V.q.trim())l=l.filter(p=>nz(p.n).includes(nz(V.q.trim())));
+ if(V.s==='a')l.sort((a,b)=>a.p-b.p);if(V.s==='d')l.sort((a,b)=>b.p-a.p);if(V.s==='n')l.sort((a,b)=>a.n.localeCompare(b.n));
+ const ct=CATS.find(c=>c[0]===V.cat);
+ $('#vt').textContent=V.q.trim()?`${l.length} resultado(s) para "${V.q}"`:ct?ct[2]:'Todos os produtos';
+ $('#gr').innerHTML=l.length?l.map(p=>`<article class="pc"><div class="pi" onclick="prod(${p.id})">${p.e}${p.o?`<span class="bd">-${Math.round((1-p.p/p.o)*100)}%</span>`:''}</div><h3 class="pn" onclick="prod(${p.id})">${esc(p.n)}</h3><div><span class="old">${p.o?brl(p.o):''}</span><span class="now">${brl(p.p)}</span></div><span class="un">${UN[p.u]}</span><button class="add" onclick="add(${p.id})">Adicionar</button></article>`).join(''):'<p class="emp" style="grid-column:1/-1">Nenhum produto encontrado.</p>'}
+function prod(id){const p=P(id);op(`<button class="x" onclick="cm()">✕</button><div class="pd"><div class="pi">${p.e}</div><div><h3>${esc(p.n)}</h3>${p.o?`<span class="old">${brl(p.o)}</span>`:''}<div class="now" style="font-size:26px">${brl(p.p)}</div><p class="un" style="margin-bottom:12px">${UN[p.u]} • ${(CATS.find(c=>c[0]===p.c)||[])[2]}</p><div class="qt"><button onclick="pq(-1)">−</button><span id="pqv">1</span><button onclick="pq(1)">+</button></div><button class="pri" style="margin-top:14px" onclick="add(${p.id},+$('#pqv').textContent);cm()">Adicionar ao carrinho</button></div></div>`)}
+function pq(d){const e=$('#pqv');e.textContent=Math.max(1,Math.min(99,+e.textContent+d))}
+/* ===== carrinho ===== */
+const items=()=>Object.keys(cart).map(k=>({p:P(+k),q:cart[k]})).filter(i=>i.p);
+const sub=()=>items().reduce((s,i)=>s+i.p.p*i.q,0);
+function add(id,q=1){cart[id]=Math.min(99,(cart[id]||0)+q);sc();toast('✓ Adicionado ao carrinho')}
+function chg(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];sc()}
+function rm(id){delete cart[id];sc()}
+function sc(){sv('itb_cart',cart);const n=items().reduce((s,i)=>s+i.q,0);$('#cc').textContent=n;rc()}
+function rc(){
+ const l=items();
+ $('#cb').innerHTML=l.length?l.map(({p,q})=>`<div class="ci"><span class="e">${p.e}</span><div><b>${esc(p.n)}</b><br>${brl(p.p)} • ${UN[p.u]}<br><span class="qt" style="margin-top:4px"><button onclick="chg(${p.id},-1)">−</button><span>${q}</span><button onclick="chg(${p.id},1)">+</button></span></div><div style="text-align:right"><b>${brl(p.p*q)}</b><br><button class="lk" onclick="rm(${p.id})">remover</button></div></div>`).join(''):'<p class="emp">Seu carrinho está vazio.</p>';
+ const s=sub();
+ $('#cf').innerHTML=l.length?`<div class="rw"><span>Subtotal</span><b>${brl(s)}</b></div><p class="un">Taxa de entrega calculada no fechamento (grátis acima de ${brl(C.free)}).</p><button class="pri" onclick="checkout()">Finalizar compra</button><button class="sec2" onclick="clr()">Esvaziar carrinho</button>`:'';
+}
+function clr(){cart={};sc()}
+function dr(o){$('#dr').classList.toggle('on',!!o);$('#ov').classList.toggle('on',!!o);if(o)rc()}
+/* ===== modal ===== */
+function op(h){$('#mb').innerHTML=h;$('#mo').classList.add('on')}
+function cm(){$('#mo').classList.remove('on')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){cm();dr(0)}});
+/* ===== contas (armazenadas no navegador) ===== */
+const users=()=>ld('itb_users',[]),me=()=>users().find(u=>u.email===ld('itb_ses',''));
+function hdr(){const u=me();$('#accl').textContent=u?u.name.split(' ')[0]:'Entrar'}
+function conta(){me()?area('pedidos'):auth('in')}
+function auth(t){op(`<button class="x" onclick="cm()">✕</button><div class="tabs"><button class="${t=='in'?'on':''}" onclick="auth('in')">Entrar</button><button class="${t=='up'?'on':''}" onclick="auth('up')">Criar conta</button></div>`+(t=='in'?
+ `<form class="fm" onsubmit="return login(event)"><label>E-mail<input name="email" type="email" required autocomplete="email"></label><label>Senha<input name="pw" type="password" required autocomplete="current-password"></label><div class="er" id="er"></div><button class="pri">Entrar</button></form>`:
+ `<form class="fm" onsubmit="return reg(event)"><label>Nome completo<input name="name" required minlength="3" autocomplete="name"></label><label>E-mail<input name="email" type="email" required autocomplete="email"></label><label>WhatsApp (com DDD)<input name="phone" required inputmode="tel" placeholder="(12) 90000-0000" autocomplete="tel"></label><div class="g2"><label>Senha (mín. 6)<input name="pw" type="password" required minlength="6" autocomplete="new-password"></label><label>Confirmar senha<input name="pw2" type="password" required minlength="6" autocomplete="new-password"></label></div><div class="er" id="er"></div><button class="pri">Criar conta</button></form>`))}
+async function reg(e){e.preventDefault();const f=Object.fromEntries(new FormData(e.target)),er=$('#er');
+ const em=f.email.trim().toLowerCase(),ph=f.phone.replace(/\D/g,'');
+ if(f.pw!==f.pw2){er.textContent='As senhas não conferem.';return false}
+ if(ph.length<10||ph.length>11){er.textContent='Informe o WhatsApp com DDD.';return false}
+ const l=users();if(l.some(u=>u.email===em)){er.textContent='Este e-mail já está cadastrado.';return false}
+ l.push({name:f.name.trim(),email:em,phone:ph,h:await hash(f.pw),addrs:[],at:new Date().toISOString()});sv('itb_users',l);sv('itb_ses',em);hdr();cm();toast('Conta criada! Bem-vindo(a).');return false}
+async function login(e){e.preventDefault();const f=Object.fromEntries(new FormData(e.target)),u=users().find(x=>x.email===f.email.trim().toLowerCase());
+ if(!u||u.h!==await hash(f.pw)){$('#er').textContent='E-mail ou senha incorretos.';return false}
+ sv('itb_ses',u.email);hdr();cm();toast('Olá, '+u.name.split(' ')[0]+'!');return false}
+function out(){sv('itb_ses','');hdr();cm();toast('Você saiu da conta.')}
+function area(t){const u=me();if(!u)return auth('in');
+ const tb=`<button class="x" onclick="cm()">✕</button><h3>Olá, ${esc(u.name.split(' ')[0])}</h3><div class="tabs">${[['pedidos','Meus pedidos'],['end','Endereços'],['dados','Meus dados']].map(x=>`<button class="${t==x[0]?'on':''}" onclick="area('${x[0]}')">${x[1]}</button>`).join('')}</div>`;let b='';
+ if(t=='pedidos'){const o=ld('itb_orders',[]).filter(x=>x.email===u.email).reverse();b=o.length?o.map(x=>`<div class="card"><b>Pedido #${x.id}</b> • ${new Date(x.date).toLocaleString('pt-BR')}<br>${x.items.map(i=>`${i.q}x ${esc(i.n)}`).join(', ')}<br>${x.mode=='retirada'?'Retirada na loja':'Entrega: '+esc(x.addr)} • ${esc(x.pay)}<div class="rw t" style="margin-top:6px"><span>Total</span><span>${brl(x.total)}</span></div><button class="lk" onclick="reorder(${x.id})">Repetir pedido</button></div>`).join(''):'<p class="emp">Você ainda não fez pedidos.</p>'}
+ if(t=='end'){b=(u.addrs.length?u.addrs.map((a,i)=>`<div class="card">📍 ${esc(a)} <button class="lk" style="float:right" onclick="delAd(${i})">excluir</button></div>`).join(''):'<p class="emp">Nenhum endereço salvo.</p>')+`<form class="fm" onsubmit="return newAd(event)"><label>Rua / Avenida<input name="r" required></label><div class="g2"><label>Número<input name="n" required></label><label>Bairro<input name="b" required></label></div><label>Complemento<input name="c"></label><button class="pri">Salvar endereço</button></form>`}
+ if(t=='dados'){b=`<div class="card"><b>${esc(u.name)}</b><br>${esc(u.email)}<br>WhatsApp: ${esc(u.phone)}</div><button class="sec2" onclick="out()">Sair da conta</button>`}
+ op(tb+b)}
+function newAd(e){e.preventDefault();const f=Object.fromEntries(new FormData(e.target)),l=users(),u=l.find(x=>x.email===ld('itb_ses',''));u.addrs.push(adS(f));sv('itb_users',l);area('end');return false}
+const adS=f=>`${f.r.trim()}, ${f.n.trim()}${f.c&&f.c.trim()?' - '+f.c.trim():''} - ${f.b.trim()}, Taubaté/SP`;
+function delAd(i){const l=users(),u=l.find(x=>x.email===ld('itb_ses',''));u.addrs.splice(i,1);sv('itb_users',l);area('end')}
+function reorder(id){const o=ld('itb_orders',[]).find(x=>x.id===id);if(!o)return;o.items.forEach(i=>{if(P(i.id))cart[i.id]=(cart[i.id]||0)+i.q});sc();cm();dr(1)}
+/* ===== checkout ===== */
+function fee(mode){return mode=='retirada'||sub()>=C.free?0:C.fee}
+function checkout(){const u=me();if(!u){dr(0);toast('Entre ou crie sua conta para finalizar.');return auth('in')}
+ if(sub()<C.min){return toast('Pedido mínimo: '+brl(C.min))}
+ dr(0);op(`<button class="x" onclick="cm()">✕</button><h3>Finalizar pedido</h3><form class="fm" onsubmit="return pedido(event)">
+ <label>Como deseja receber?<select name="mode" id="md" onchange="ckt()"><option value="entrega">Entrega em casa</option><option value="retirada">Retirar na loja</option></select></label>
+ <div id="ad" class="fm">${u.addrs.length?`<label>Endereço<select name="sel" id="sel" onchange="$('#na').style.display=this.value==''?'grid':'none'">${u.addrs.map((a,i)=>`<option value="${i}">${esc(a)}</option>`).join('')}<option value="">+ Novo endereço</option></select></label>`:''}
+  <div id="na" class="fm" style="display:${u.addrs.length?'none':'grid'}"><label>Rua / Avenida<input name="r"></label><div class="g2"><label>Número<input name="n"></label><label>Bairro<input name="b"></label></div><label>Complemento<input name="c"></label></div></div>
+ <label>Forma de pagamento<select name="pay" id="py" onchange="$('#tr').style.display=this.value=='Dinheiro'?'grid':'none'"><option>Pix</option><option>Cartão de crédito (na entrega)</option><option>Cartão de débito (na entrega)</option><option>Dinheiro</option></select></label>
+ <label id="tr" style="display:none">Troco para quanto?<input name="troco" placeholder="Ex.: R$ 100,00"></label>
+ <label>Observações<textarea name="obs" rows="2"></textarea></label>
+ <div class="card" id="rs"></div><div class="er" id="er"></div><button class="pri">Enviar pedido pelo WhatsApp</button></form>`);ckt()}
+function ckt(){const m=$('#md').value;$('#ad').style.display=m=='retirada'?'none':'grid';const f=fee(m);$('#rs').innerHTML=`<div class="rw"><span>Subtotal</span><span>${brl(sub())}</span></div><div class="rw"><span>Entrega</span><span>${f?brl(f):'Grátis'}</span></div><div class="rw t"><span>Total</span><span>${brl(sub()+f)}</span></div>`}
+function pedido(e){e.preventDefault();const f=Object.fromEntries(new FormData(e.target)),u=me(),er=$('#er');let addr='';
+ if(f.mode=='entrega'){
+  if(f.sel!==undefined&&f.sel!==''){addr=u.addrs[+f.sel]}
+  else{if(!(f.r&&f.n&&f.b&&f.r.trim()&&f.n.trim()&&f.b.trim())){er.textContent='Preencha rua, número e bairro.';return false}addr=adS(f);const l=users(),x=l.find(y=>y.email===u.email);if(!x.addrs.includes(addr)){x.addrs.push(addr);sv('itb_users',l)}}
+ }
+ const l=items(),fe=fee(f.mode),total=sub()+fe,all=ld('itb_orders',[]),id=1000+all.length+1;
+ const o={id,email:u.email,date:new Date().toISOString(),items:l.map(i=>({id:i.p.id,n:i.p.n,q:i.q,p:i.p.p})),sub:sub(),fee:fe,total,mode:f.mode,addr,pay:f.pay+(f.troco?' (troco p/ '+f.troco+')':''),obs:f.obs||''};
+ all.push(o);sv('itb_orders',all);cart={};sc();
+ const msg=`*Pedido #${id} — Supermercado Itambé*\nCliente: ${u.name}\nWhatsApp: ${u.phone}\n\n${o.items.map(i=>`${i.q}x ${i.n} — ${brl(i.p*i.q)}`).join('\n')}\n\nSubtotal: ${brl(o.sub)}\nEntrega: ${fe?brl(fe):'Grátis'}\n*Total: ${brl(total)}*\n\n${f.mode=='retirada'?'Retirada na loja':'Entrega: '+addr}\nPagamento: ${o.pay}${o.obs?'\nObs.: '+o.obs:''}`;
+ const url=`https://api.whatsapp.com/send?phone=${C.wa}&text=${encodeURIComponent(msg)}`;
+ window.open(url,'_blank');
+ op(`<button class="x" onclick="cm()">✕</button><h3>✅ Pedido #${id} registrado!</h3><p style="font-size:14px;margin-bottom:12px">Abrimos o WhatsApp com os dados do seu pedido. <b>Confirme o envio da mensagem</b> para que a loja receba.</p><a class="pri" style="display:block" href="${url}" target="_blank" rel="noopener">Abrir WhatsApp novamente</a><button class="sec2" style="margin-top:8px" onclick="area('pedidos')">Ver meus pedidos</button>`);return false}
+/* ===== extras ===== */
+function news(e){e.preventDefault();const l=ld('itb_news',[]),m=$('#ne').value.trim().toLowerCase();if(!l.includes(m)){l.push(m);sv('itb_news',l)}$('#ne').value='';toast('Inscrito com sucesso! ✓');return false}
+(function(){
+ $('#addr').textContent=C.addr;$('#ph').textContent=C.phone;$('#f1').textContent='📞 '+C.phone;$('#cnpj').textContent=C.cnpj;$('#yr').textContent=new Date().getFullYear();
+ $('#entr').textContent=`Taxa de ${brl(C.fee)} — grátis em compras acima de ${brl(C.free)}. Pedido mínimo ${brl(C.min)}.`;
+ const w=`https://api.whatsapp.com/send?phone=${C.wa}`;$('#waf').href=w;const f2=$('#f2');f2.href=w;f2.textContent='💬 '+C.waL;const f3=$('#f3');f3.href='mailto:'+C.email;f3.textContent='✉️ '+C.email;
+ const sl=[...document.querySelectorAll('.sl')],dt=[...document.querySelectorAll('.dots i')];let k=0;
+ const go=n=>{k=n;sl.forEach((s,i)=>{s.classList.toggle('on',i===k);dt[i].classList.toggle('on',i===k)})};
+ dt.forEach((d,i)=>d.onclick=()=>go(i));setInterval(()=>go((k+1)%sl.length),6000);
+ nav();grid();sc();hdr();
 })();
 </script>
 </body>
