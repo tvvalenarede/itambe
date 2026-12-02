@@ -20,7 +20,7 @@ a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;c
 .lt{display:flex;flex-direction:column;line-height:1}.lt small{font-size:9px;letter-spacing:2px;text-transform:uppercase}.lt b{font-size:20px;letter-spacing:1px}
 .sr{flex:1;max-width:620px;display:flex}.sr input{flex:1;height:46px;border:1px solid var(--l);border-radius:12px 0 0 12px;padding:0 16px;outline:0;min-width:0}
 .sr button{width:52px;background:#fff;border-radius:0 12px 12px 0;border:1px solid var(--l);border-left:0}
-.ab{display:flex;gap:4px;margin-left:auto}.ib{padding:10px 12px;border-radius:10px;color:var(--r);font-weight:500;font-size:14px;position:relative;white-space:nowrap}.ib:hover{background:rgba(216,22,52,.1)}
+.ab{display:flex;gap:4px;margin-left:auto;align-items:center}.ib{padding:10px 12px;border-radius:10px;color:var(--r);font-weight:500;font-size:14px;position:relative;white-space:nowrap;display:flex;align-items:center;gap:4px}.ib:hover{background:rgba(216,22,52,.1)}
 .cc{position:absolute;top:0;right:0;background:var(--r);color:#fff;font-size:10px;font-weight:700;min-width:18px;height:18px;border-radius:9px;display:grid;place-items:center}
 .nv{border-top:1px solid rgba(216,22,52,.15);overflow-x:auto;scrollbar-width:none}.nv .in{display:flex;gap:4px;padding:6px 16px;white-space:nowrap}
 .ch{padding:8px 14px;border-radius:99px;font-size:13px;font-weight:500;color:var(--r)}.ch:hover{background:rgba(216,22,52,.1)}.ch.on{background:var(--r);color:#fff}
@@ -57,7 +57,21 @@ footer{background:#fff;margin-top:24px}.fs{padding:22px 0;border-bottom:1px soli
 .fb{background:var(--b);color:#fff;padding:14px 0;font-size:13px}.fb .in{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .wa{position:fixed;bottom:16px;left:16px;z-index:50;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;font-size:28px;box-shadow:0 8px 20px rgba(37,211,102,.4)}
 .ts{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(30px);background:#1A202C;color:#fff;padding:12px 20px;border-radius:10px;z-index:99;opacity:0;transition:.3s;font-size:14px;pointer-events:none}.ts.on{opacity:1;transform:translateX(-50%)}
-@media(max-width:768px){.hm{flex-wrap:wrap}.sr{order:3;flex:1 1 100%;max-width:none}.ib .lb{display:none}.lt small{display:none}.sl h1,.sl h2{font-size:24px}.gr{grid-template-columns:repeat(2,1fr)}.pd{grid-template-columns:1fr;text-align:center}.g2{grid-template-columns:1fr}}
+
+/* ===== MOBILE ===== */
+@media(max-width:768px){
+  .hm{flex-wrap:wrap;gap:10px}
+  .sr{order:3;flex:1 1 100%;max-width:none}
+  /* CORREÇÃO: "Entrar" agora aparece no celular */
+  .ib .lb{display:inline !important}
+  .lt small{display:none}
+  .sl h1,.sl h2{font-size:24px}
+  .gr{grid-template-columns:repeat(2,1fr)}
+  .pd{grid-template-columns:1fr;text-align:center}
+  .g2{grid-template-columns:1fr}
+  .ab{gap:2px}
+  .ib{padding:8px 10px;font-size:13px}
+}
 </style>
 </head>
 <body>
@@ -66,7 +80,10 @@ footer{background:#fff;margin-top:24px}.fs{padding:22px 0;border-bottom:1px soli
  <div class="hm">
   <a class="logo" href="./"><span class="lm">R</span><span class="lt"><small>Supermercado</small><b>RND</b></span></a>
   <form class="sr" onsubmit="return busca(event)"><input id="q" type="search" placeholder="Busque pelo produto" autocomplete="off" oninput="V.q=this.value;grid()"><button aria-label="Buscar">🔍</button></form>
-  <div class="ab"><button class="ib" id="acc" onclick="conta()">👤 <span class="lb" id="accl">Entrar</span></button><button class="ib" onclick="dr(1)" aria-label="Carrinho">🛒<span class="cc" id="cc">0</span></button></div>
+  <div class="ab">
+    <button class="ib" id="acc" onclick="conta()">👤 <span class="lb" id="accl">Entrar</span></button>
+    <button class="ib" onclick="dr(1)" aria-label="Carrinho">🛒<span class="cc" id="cc">0</span></button>
+  </div>
  </div>
  <nav class="nv"><div class="in" id="nav"></div></nav>
 </header>
