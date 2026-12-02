@@ -1,1 +1,429 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Supermercado Itambé — Taubaté/SP</title>
+  <meta name="description" content="Compre online no Supermercado Itambé em Taubaté/SP. Ofertas, entrega rápida e os melhores produtos para sua casa." />
+  <meta name="theme-color" content="#191982" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23d81634'/%3E%3Ctext x='50' y='68' font-family='Arial' font-size='56' font-weight='bold' fill='%23FFDE21' text-anchor='middle'%3EI%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ============ SVG SPRITE ============ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 448 512" fill="currentColor"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M3 2.5v19c0 .4.4.7.8.5l11.5-9.5c.2-.2.2-.5 0-.6L3.8 2c-.4-.3-.8 0-.8.5z"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24" fill="currentColor"><path d="M16.365 1.43c0 1.14-.42 2.2-1.25 3.17-.99 1.16-2.19 1.83-3.49 1.73-.02-.14-.03-.28-.03-.43 0-1.1.48-2.27 1.33-3.2.43-.47.97-.86 1.63-1.17.65-.3 1.27-.47 1.85-.5.01.13.02.27.02.4zm4.02 16.32c-.32.74-.7 1.42-1.15 2.05-.61.87-1.1 1.47-1.49 1.8-.6.55-1.24.83-1.93.85-.49 0-1.09-.14-1.78-.43-.7-.29-1.34-.43-1.92-.43-.61 0-1.27.14-1.98.43-.71.29-1.27.44-1.7.46-.66.03-1.32-.26-1.97-.87-.42-.36-.94-.98-1.55-1.87-.66-.95-1.2-2.05-1.62-3.3-.45-1.36-.68-2.68-.68-3.96 0-1.46.32-2.72.95-3.78.5-.85 1.16-1.52 1.99-2.01.83-.49 1.72-.74 2.69-.76.52 0 1.2.16 2.05.47.85.31 1.39.47 1.63.47.18 0 .79-.19 1.83-.56.98-.35 1.81-.49 2.48-.43 1.83.15 3.2.87 4.11 2.16-1.64 1-2.45 2.39-2.43 4.18.01 1.39.52 2.55 1.51 3.47.45.43.95.76 1.51.99-.12.35-.25.68-.38 1z"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 320 512" fill="currentColor"><path d="M80 299.3V512H196V299.3h86l15.7-97.3H196V137.3c0-26.6 8.5-44.7 46.8-44.7H303V5.7C288.9 3.9 261.8 1 230 1c-71.4 0-120 43.6-120 123.6v77.4H25.4v97.3H80z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></symbol>
+  </svg>
+
+  <!-- ============ TOPBAR ============ -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="store-info">
+        <span class="prefix">Você está navegando em:</span>
+        <b>Supermercado Itambé — Rua Exemplo, 123, Taubaté - SP</b>
+      </div>
+      <div class="topbar-links">
+        <a href="#horarios"><svg class="icon"><use href="#i-clock"/></svg><span>Horários de atendimento</span></a>
+        <span class="topbar-phone"><svg class="icon"><use href="#i-phone"/></svg>(12) 3632-0000</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <div class="header-sticky">
+    <div class="header-main">
+      <div class="header-main-inner">
+        <a class="logo" href="./" aria-label="Supermercado Itambé - Início">
+          <span class="logo-mark">I</span>
+          <span class="logo-text"><small>Supermercado</small><strong>ITAMBÉ</strong></span>
+        </a>
+
+        <form class="search" data-search-form role="search">
+          <input type="search" placeholder="Busque pelo produto" aria-label="Buscar produto" data-search-input autocomplete="off" />
+          <button type="submit" aria-label="Buscar"><svg class="icon"><use href="#i-search"/></svg></button>
+        </form>
+
+        <div class="header-actions">
+          <div class="nav-item">
+            <button class="icon-btn" id="account-toggle" aria-expanded="false" aria-haspopup="true">
+              <svg class="icon"><use href="#i-user"/></svg>
+              <span class="label">Minha conta</span>
+              <svg class="icon icon-sm"><use href="#i-chevron-down"/></svg>
+            </button>
+            <div class="dropdown-menu" id="account-menu">
+              <a href="#">Entrar</a>
+              <a href="#">Criar conta</a>
+              <a href="#">Meus pedidos</a>
+              <a href="#">Meus endereços</a>
+            </div>
+          </div>
+          <button class="icon-btn" aria-label="Carrinho">
+            <svg class="icon"><use href="#i-cart"/></svg>
+            <span class="cart-count" id="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ NAV ============ -->
+    <nav class="header-nav">
+      <div class="header-nav-inner">
+        <div class="nav-item">
+          <button class="nav-categories" id="categories-toggle" aria-expanded="false" aria-haspopup="true">
+            <svg class="icon"><use href="#i-menu"/></svg>
+            <span>Categorias</span>
+            <svg class="icon icon-sm"><use href="#i-chevron-down"/></svg>
+          </button>
+          <div class="mega-menu" id="mega-menu">
+            <div class="mega-menu-grid">
+              <a href="#ofertas"><span>🏷️</span> Promoções</a>
+              <a href="#"><span>🥩</span> Açougue</a>
+              <a href="#"><span>🥖</span> Padaria</a>
+              <a href="#"><span>💄</span> Perfumaria e Higiene</a>
+              <a href="#"><span>🐾</span> Pet Shop</a>
+              <a href="#"><span>💊</span> Medicamentos</a>
+              <a href="#"><span>🛒</span> Mercearia</a>
+              <a href="#"><span>🧹</span> Limpeza</a>
+              <a href="#"><span>🔌</span> Eletrodomésticos</a>
+              <a href="#"><span>❄️</span> Congelados</a>
+              <a href="#"><span>🍽️</span> Bazar</a>
+              <a href="#"><span>🥤</span> Bebidas</a>
+              <a href="#"><span>🚗</span> Automotivo</a>
+              <a href="#"><span>🥬</span> Hortifruti</a>
+              <a href="#"><span>⛺</span> Camping</a>
+              <a href="#"><span>📦</span> Diversos</a>
+              <a href="#"><span>🧊</span> Geladeira</a>
+              <a href="#"><span>🧈</span> Laticínios</a>
+              <a href="#"><span>🏠</span> Utilidades Domésticas</a>
+            </div>
+          </div>
+        </div>
+        <a class="nav-link" href="#ofertas">Ofertas</a>
+        <a class="nav-link" href="#departamentos">Departamentos</a>
+        <a class="nav-link" href="#horarios">Entrega</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-label="Destaques">
+    <div class="hero-track">
+      <div class="hero-slide hero-slide--blue">
+        <div class="hero-content">
+          <span class="hero-tag">Bem-vindo</span>
+          <h1>Supermercado Itambé</h1>
+          <p>Compre online e receba em casa em Taubaté e região.</p>
+          <a href="#ofertas" class="hero-btn">Ver ofertas</a>
+        </div>
+      </div>
+      <div class="hero-slide hero-slide--red">
+        <div class="hero-content">
+          <span class="hero-tag">Ofertas da semana</span>
+          <h2>Descontos em mais de 500 produtos</h2>
+          <p>Preços especiais válidos enquanto durarem os estoques.</p>
+          <a href="#ofertas" class="hero-btn">Aproveitar agora</a>
+        </div>
+      </div>
+      <div class="hero-slide hero-slide--yellow">
+        <div class="hero-content">
+          <span class="hero-tag">Entrega rápida</span>
+          <h2>Receba em até 2 horas</h2>
+          <p>Entregamos em Taubaté e bairros selecionados.</p>
+          <a href="#horarios" class="hero-btn">Saiba mais</a>
+        </div>
+      </div>
+    </div>
+    <button class="hero-arrow prev" aria-label="Anterior"><svg class="icon"><use href="#i-chevron-left"/></svg></button>
+    <button class="hero-arrow next" aria-label="Próximo"><svg class="icon"><use href="#i-chevron-right"/></svg></button>
+    <div class="hero-dots">
+      <button class="hero-dot active" aria-label="Slide 1"></button>
+      <button class="hero-dot" aria-label="Slide 2"></button>
+      <button class="hero-dot" aria-label="Slide 3"></button>
+    </div>
+  </section>
+
+  <!-- ============ DEPARTAMENTOS ============ -->
+  <section class="section" id="departamentos">
+    <div class="section-header">
+      <h2 class="section-title">Departamentos</h2>
+      <a class="section-link" href="#mega-menu" onclick="document.getElementById('categories-toggle').click(); return false;">Ver todos</a>
+    </div>
+    <div class="carousel" data-carousel>
+      <button class="carousel-arrow prev" data-prev aria-label="Anterior"><svg class="icon"><use href="#i-chevron-left"/></svg></button>
+      <div class="carousel-track">
+        <a class="dept-card" href="#ofertas"><span class="dept-icon">🏷️</span><span class="dept-name">Promoções</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">🥩</span><span class="dept-name">Açougue</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">🥖</span><span class="dept-name">Padaria</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">💄</span><span class="dept-name">Perfumaria e Higiene</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">🐾</span><span class="dept-name">Pet Shop</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">💊</span><span class="dept-name">Medicamentos</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">🛒</span><span class="dept-name">Mercearia</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">🧹</span><span class="dept-name">Limpeza</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">🔌</span><span class="dept-name">Eletrodomésticos</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">❄️</span><span class="dept-name">Congelados</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">🍽️</span><span class="dept-name">Bazar</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">🥤</span><span class="dept-name">Bebidas</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">🚗</span><span class="dept-name">Automotivo</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">🥬</span><span class="dept-name">Hortifruti</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">⛺</span><span class="dept-name">Camping</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">📦</span><span class="dept-name">Diversos</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">🧊</span><span class="dept-name">Geladeira</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">🧈</span><span class="dept-name">Laticínios e Derivados</span></a>
+        <a class="dept-card" href="#"><span class="dept-icon">🏠</span><span class="dept-name">Utilidades Domésticas</span></a>
+      </div>
+      <button class="carousel-arrow next" data-next aria-label="Próximo"><svg class="icon"><use href="#i-chevron-right"/></svg></button>
+    </div>
+  </section>
+
+  <!-- ============ RESULTADO DE BUSCA ============ -->
+  <div id="search-results-info" class="search-info" hidden>
+    <span id="search-results-text"></span>
+    <button id="clear-search" class="link-btn">Limpar busca</button>
+  </div>
+
+  <!-- ============ OFERTAS ============ -->
+  <section class="section" id="ofertas" data-products-section>
+    <div class="section-header">
+      <h2 class="section-title">Ofertas da Semana</h2>
+      <a class="section-link" href="#">Ver todas</a>
+    </div>
+    <div class="carousel" data-carousel>
+      <button class="carousel-arrow prev" data-prev aria-label="Anterior"><svg class="icon"><use href="#i-chevron-left"/></svg></button>
+      <div class="carousel-track">
+
+        <article class="product-card" data-name="Arroz Branco Tipo 1 5kg">
+          <div class="product-image">🍚<span class="product-badge">-17%</span></div>
+          <h3 class="product-name">Arroz Branco Tipo 1 5kg</h3>
+          <div class="product-price"><span class="old">R$ 29,90</span><span class="now">R$ 24,90</span></div>
+          <span class="product-unit">Unidade</span>
+          <button class="add-btn">Adicionar</button>
+        </article>
+
+        <article class="product-card" data-name="Feijão Carioca 1kg">
+          <div class="product-image">🫘<span class="product-badge">-17%</span></div>
+          <h3 class="product-name">Feijão Carioca 1kg</h3>
+          <div class="product-price"><span class="old">R$ 8,99</span><span class="now">R$ 7,49</span></div>
+          <span class="product-unit">Unidade</span>
+          <button class="add-btn">Adicionar</button>
+        </article>
+
+        <article class="product-card" data-name="Óleo de Soja 900ml">
+          <div class="product-image">🫗<span class="product-badge">-15%</span></div>
+          <h3 class="product-name">Óleo de Soja 900ml</h3>
+          <div class="product-price"><span class="old">R$ 7,99</span><span class="now">R$ 6,79</span></div>
+          <span class="product-unit">Unidade</span>
+          <button class="add-btn">Adicionar</button>
+        </article>
+
+        <article class="product-card" data-name="Café Torrado e Moído 500g">
+          <div class="product-image">☕<span class="product-badge">-15%</span></div>
+          <h3 class="product-name">Café Torrado e Moído 500g</h3>
+          <div class="product-price"><span class="old">R$ 19,90</span><span class="now">R$ 16,90</span></div>
+          <span class="product-unit">Unidade</span>
+          <button class="add-btn">Adicionar</button>
+        </article>
+
+        <article class="product-card" data-name="Leite Integral 1L">
+          <div class="product-image">🥛<span class="product-badge">-17%</span></div>
+          <h3 class="product-name">Leite Integral 1L</h3>
+          <div class="product-price"><span class="old">R$ 5,99</span><span class="now">R$ 4,99</span></div>
+          <span class="product-unit">Unidade</span>
+          <button class="add-btn">Adicionar</button>
+        </article>
+
+        <article class="product-card" data-name="Açúcar Refinado 1kg">
+          <div class="product-image">🍬<span class="product-badge">-18%</span></div>
+          <h3 class="product-name">Açúcar Refinado 1kg</h3>
+          <div class="product-price"><span class="old">R$ 5,49</span><span class="now">R$ 4,49</span></div>
+          <span class="product-unit">Unidade</span>
+          <button class="add-btn">Adicionar</button>
+        </article>
+
+        <article class="product-card" data-name="Macarrão Espaguete 500g">
+          <div class="product-image">🍝<span class="product-badge">-20%</span></div>
+          <h3 class="product-name">Macarrão Espaguete 500g</h3>
+          <div class="product-price"><span class="old">R$ 4,99</span><span class="now">R$ 3,99</span></div>
+          <span class="product-unit">Unidade</span>
+          <button class="add-btn">Adicionar</button>
+        </article>
+
+        <article class="product-card" data-name="Detergente 500ml">
+          <div class="product-image">🧴<span class="product-badge">-24%</span></div>
+          <h3 class="product-name">Detergente 500ml</h3>
+          <div class="product-price"><span class="old">R$ 3,29</span><span class="now">R$ 2,49</span></div>
+          <span class="product-unit">Unidade</span>
+          <button class="add-btn">Adicionar</button>
+        </article>
+
+      </div>
+      <button class="carousel-arrow next" data-next aria-label="Próximo"><svg class="icon"><use href="#i-chevron-right"/></svg></button>
+    </div>
+  </section>
+
+  <!-- ============ MAIS VENDIDOS ============ -->
+  <section class="section" id="mais-vendidos" data-products-section>
+    <div class="section-header">
+      <h2 class="section-title">Mais Vendidos</h2>
+      <a class="section-link" href="#">Ver todos</a>
+    </div>
+    <div class="carousel" data-carousel>
+      <button class="carousel-arrow prev" data-prev aria-label="Anterior"><svg class="icon"><use href="#i-chevron-left"/></svg></button>
+      <div class="carousel-track">
+
+        <article class="product-card" data-name="Frango Inteiro Congelado kg">
+          <div class="product-image">🍗</div>
+          <h3 class="product-name">Frango Inteiro Congelado</h3>
+          <div class="product-price"><span class="now">R$ 12,90</span></div>
+          <span class="product-unit">por kg</span>
+          <button class="add-btn">Adicionar</button>
+        </article>
+
+        <article class="product-card" data-name="Banana Prata kg">
+          <div class="product-image">🍌</div>
+          <h3 class="product-name">Banana Prata</h3>
+          <div class="product-price"><span class="now">R$ 5,99</span></div>
+          <span class="product-unit">por kg</span>
+          <button class="add-btn">Adicionar</button>
+        </article>
+
+        <article class="product-card" data-name="Pão de Forma 500g">
+          <div class="product-image">🍞</div>
+          <h3 class="product-name">Pão de Forma 500g</h3>
+          <div class="product-price"><span class="now">R$ 7,29</span></div>
+          <span class="product-unit">Unidade</span>
+          <button class="add-btn">Adicionar</button>
+        </article>
+
+        <article class="product-card" data-name="Refrigerante Cola 2L">
+          <div class="product-image">🥤</div>
+          <h3 class="product-name">Refrigerante Cola 2L</h3>
+          <div class="product-price"><span class="now">R$ 8,99</span></div>
+          <span class="product-unit">Unidade</span>
+          <button class="add-btn">Adicionar</button>
+        </article>
+
+        <article class="product-card" data-name="Queijo Mussarela kg">
+          <div class="product-image">🧀</div>
+          <h3 class="product-name">Queijo Mussarela</h3>
+          <div class="product-price"><span class="now">R$ 39,90</span></div>
+          <span class="product-unit">por kg</span>
+          <button class="add-btn">Adicionar</button>
+        </article>
+
+        <article class="product-card" data-name="Ovos Brancos Dúzia">
+          <div class="product-image">🥚</div>
+          <h3 class="product-name">Ovos Brancos — Dúzia</h3>
+          <div class="product-price"><span class="now">R$ 9,90</span></div>
+          <span class="product-unit">Dúzia</span>
+          <button class="add-btn">Adicionar</button>
+        </article>
+
+        <article class="product-card" data-name="Papel Higiênico 12 rolos">
+          <div class="product-image">🧻</div>
+          <h3 class="product-name">Papel Higiênico 12 rolos</h3>
+          <div class="product-price"><span class="now">R$ 18,90</span></div>
+          <span class="product-unit">Pacote</span>
+          <button class="add-btn">Adicionar</button>
+        </article>
+
+        <article class="product-card" data-name="Sabonete 90g">
+          <div class="product-image">🧼</div>
+          <h3 class="product-name">Sabonete 90g</h3>
+          <div class="product-price"><span class="now">R$ 2,99</span></div>
+          <span class="product-unit">Unidade</span>
+          <button class="add-btn">Adicionar</button>
+        </article>
+
+      </div>
+      <button class="carousel-arrow next" data-next aria-label="Próximo"><svg class="icon"><use href="#i-chevron-right"/></svg></button>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER ============ -->
+  <section class="newsletter">
+    <div class="newsletter-inner">
+      <div class="newsletter-text">
+        <h2>Aproveite as nossas promoções!</h2>
+        <p>Cadastre seu e-mail e receba ofertas exclusivas.</p>
+      </div>
+      <form class="newsletter-form" data-newsletter-form>
+        <input type="email" placeholder="Digite o seu e-mail" required maxlength="230" aria-label="E-mail" />
+        <button type="submit">QUERO RECEBER</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer-main">
+
+      <div class="footer-section">
+        <h3>Atendimento</h3>
+        <div class="footer-links">
+          <span class="contact-item"><svg class="icon"><use href="#i-phone"/></svg>(12) 3632-0000</span>
+          <a class="contact-item" href="https://api.whatsapp.com/send?phone=5512900000000" target="_blank" rel="noopener"><svg class="icon"><use href="#i-whatsapp"/></svg>(12) 90000-0000</a>
+          <a class="contact-item" href="mailto:contato@itambe.example"><svg class="icon"><use href="#i-mail"/></svg>contato@itambe.example</a>
+        </div>
+      </div>
+
+      <div class="footer-section" id="horarios">
+        <h3>Horários de atendimento</h3>
+        <div class="footer-links">
+          <span class="contact-item"><svg class="icon"><use href="#i-clock"/></svg>Seg. a Sáb.: 7h às 22h</span>
+          <span class="contact-item"><svg class="icon"><use href="#i-clock"/></svg>Domingo: 7h às 14h</span>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h3>Baixe o app</h3>
+        <div class="footer-links">
+          <a class="store-btn" href="#" target="_blank" rel="noopener"><svg class="icon"><use href="#i-play"/></svg>Google Play</a>
+          <a class="store-btn" href="#" target="_blank" rel="noopener"><svg class="icon"><use href="#i-apple"/></svg>App Store</a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h3>Siga nossas redes sociais</h3>
+        <div class="footer-links">
+          <a class="social-btn" href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon"><use href="#i-facebook"/></svg></a>
+          <a class="social-btn" href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="#i-instagram"/></svg></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <span>© <span id="year"></span> Supermercado Itambé — Taubaté/SP</span>
+        <span>CNPJ 00.000.000/0001-00</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ WHATSAPP FLOAT ============ -->
+  <a class="whatsapp-float" href="https://api.whatsapp.com/send?phone=5512900000000" target="_blank" rel="noopener" aria-label="Fale conosco no WhatsApp">
+    <svg class="icon"><use href="#i-whatsapp"/></svg>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
